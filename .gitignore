@@ -11,6 +11,7 @@ test-ledger
 app/.env.local
 keys/deployer.json
 keys/oracle.json
+keys/trader.json
 *.log
 .DS_Store
 coverage

@@ -1,0 +1,18 @@
+{
+  "cluster": "devnet",
+  "rpc": "https://api.devnet.solana.com",
+  "programId": "2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ",
+  "config": "FPcKRPyHCwGqaPh4PFC6Cp8eDDcJPXBhkohKwCX2fiGp",
+  "mint": "FUrnh3Pj5XZXZSjJrgnQEUAnBsZB2RT4CFqduvdjTJiz",
+  "vault": "3StsEnK1iSzLwHW3oa3g5GjGLxqf5vL4uPUbbhBuNCmC",
+  "innoMarket": "8WU2t9k1xYS8CCFxrVzrsii1NhWyUjguCcPHNX4AatE8",
+  "sampleTrader": "cCkEFUhghTppNMqpyBM5QLBeyXjNVNpZ3o8GxwngXnh",
+  "liveOpenSig": "61EXHyWR3H3VcXYe5n4RvND8anehEtXB6MFzfL3QyjAXLhGcTawzk1s756otTHt9xphJcKRy9Q65nR3ohTyNupVf",
+  "closedTrade": {
+    "openSig": "51R6dmn914W83FnqXtVf1ULiKNHk4Ku9JZo5tTKkYShVUhXRiPxD6UWTt1KSkeRR6aHL4GEFMYLYAEX5AgTPwoYt",
+    "updateSig": "5KfidXtkepbQLaddW6fR4pusQuwwXteQr8fCoDFrSCnTzNHzFjSMJA6M3kAL6HWQHHrBgNtmNDBbyYuDuypPxuV2",
+    "closeSig": "3Ce1Nb3BhiZjkfwqxQMtdqe2iJVJKEXh1Qg2aKSEEp2UyL29he8UXAXWQmrJJvJoDqz3YWyWqBQb32xybXXLRrqG",
+    "pnl": "166499960",
+    "returned": "666499960"
+  }
+}

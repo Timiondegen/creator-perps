@@ -131,41 +131,19 @@ The integration test, in one pass:
 
 ## Deploy to devnet
 
-`solana airdrop` and `requestAirdrop` on `https://api.devnet.solana.com` return HTTP 410. The faucet is closed on that cluster. [faucet.solana.com](https://faucet.solana.com) is the replacement, and it asks you to sign in with GitHub before it will send SOL. This checkout could not get any devnet SOL without that login.
+The program is on devnet at `2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ`. Config `FPcKRPyHCwGqaPh4PFC6Cp8eDDcJPXBhkohKwCX2fiGp`. Test USDC mint `FUrnh3Pj5XZXZSjJrgnQEUAnBsZB2RT4CFqduvdjTJiz`. Public keys only are in `data/devnet.json`. The deployer key stays in `keys/deployer.json`, which is gitignored, and is not shipped to the browser.
 
-The deployer key for this machine is `keys/deployer.json` (gitignored). Fund this address with **at least 5 SOL**. The program binary needs about 2.16 SOL of rent, and deploy holds a second copy in a buffer until the upload finishes:
+Switch the header to Devnet. Portfolio reads open positions from the cluster. No key is required to look. Connect Solflare on Devnet to trade. The program faucet mints 2,000 test USDC per call. The Faucet button in Demo mode only fills the demo book.
 
-`8ZqG8yWG5CgmYhbcdhrtQBCRtg4f6XjDeu7TtiLrkuSs`
-
-On [faucet.solana.com](https://faucet.solana.com), choose Devnet, paste that address, and request SOL. Two requests may be required. Then, from this checkout:
+Keep the index inside the one-hour staleness window:
 
 ```bash
-solana config set --url https://api.devnet.solana.com --keypair keys/deployer.json
-solana balance
-anchor deploy --provider.cluster devnet --provider.wallet keys/deployer.json
-ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
-  ANCHOR_WALLET=keys/deployer.json \
-  npm run bootstrap
 ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
   ANCHOR_WALLET=keys/deployer.json \
   npm run keeper
 ```
 
-If you would rather the upgrade authority be a key you generated, replace `keys/deployer.json` before `anchor deploy`. The program address stays `2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ` as long as `keys/creator-perps-keypair.json` is the program id.
-
-Bootstrap creates the config, mints test USDC into the vault, creates the 20 markets, and writes the snapshot prices. Faucet is on, 2,000 USDC per call, oracle staleness 1 hour.
-
-Keep the prints fresh from the oracle key:
-
-```bash
-ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
-  ANCHOR_WALLET=keys/oracle.json \
-  npm run keeper
-```
-
-The admin is also allowed to push a price, which is what bootstrap uses. Set the oracle to a dedicated key with `set_oracle` before anyone else should be publishing.
-
-The app already talks to public devnet when you switch the header to Devnet. Set `NEXT_PUBLIC_RPC_URL` only if you want a different RPC. Connect Solflare with the wallet set to Devnet, then open a position. The trader needs test USDC from the program faucet first. The faucet button on the portfolio page fills the demo book, not a devnet wallet.
+The admin is the oracle. `set_oracle` can point that at another key later. A fresh deploy, if you ever need one, is `anchor deploy` then `npm run bootstrap` with the same env. The program address stays put as long as `keys/creator-perps-keypair.json` is the program id.
 
 ## Public site
 
@@ -187,7 +165,7 @@ Vercel, using your own account:
 2. Open the market. Show index versus mark, the four components, and the stale banner on ANSEM or MEOW if you click through the list.
 3. Hit Fade. The long goes through maintenance. Liquidate it. Say a keeper can do that on chain, permissionlessly.
 4. Open Predict. "Will @mert clear 80,000 views on a post in 24h?" Buy Yes. Settle. The snapshot decides. Claim.
-5. Flip to Devnet and open Connect. Solflare is the recommended wallet. If it isn't installed, the row links to the download. Say the program is the same rules the demo just used, with the vault as counterparty until there's a real book, and that the Phoenix seam is the limit-order slot.
+5. Flip to Devnet and open Portfolio. A 3x INNO long is already on the cluster. Connect is Solflare, marked Recommended. Say the program is the same rules the demo just used, with the vault as counterparty until there's a real book, and that the Phoenix seam is the limit-order slot.
 
 ## Submission blurb
 
@@ -195,7 +173,6 @@ Creator Perps is a perpetual on each creator's X mindshare, plus 24-hour yes/no 
 
 ## What's left
 
-- A funded devnet deploy. Send at least 5 SOL to `8ZqG8yWG5CgmYhbcdhrtQBCRtg4f6XjDeu7TtiLrkuSs` from [faucet.solana.com](https://faucet.solana.com), then run the deploy commands above. The program, the local validator test, and the bootstrap script are ready.
 - Mention counts, once a bearer token can call recent search counts.
 - Charging funding inside the demo book. The program already does.
 - Deposits instead of a program-minted vault, and a real Phoenix hedge for the imbalance.

@@ -1,6 +1,7 @@
 "use client";
 
 import { Avatar } from "@/components/avatar";
+import { DevnetBook } from "@/components/devnet-book";
 import { useDemo, valuePosition } from "@/components/demo-store";
 import { ShareCard } from "@/components/share-card";
 import { Button } from "@/components/ui/button";
@@ -10,6 +11,7 @@ import Link from "next/link";
 
 export function Portfolio() {
   const demo = useDemo();
+  if (demo.mode === "devnet") return <DevnetBook />;
   return (
     <div className="mx-auto max-w-4xl px-4 py-6">
       <div className="flex items-end justify-between gap-3">
