@@ -42,9 +42,9 @@ export function Header() {
             <ModeButton mode="devnet" current={demo.mode} onClick={demo.setMode} />
           </div>
           {demo.mode === "demo" ? (
-            <span className="num hidden text-sm text-muted md:inline">{money(demo.cash)} USDC</span>
+            <span className="num text-xs text-muted sm:text-sm">{money(demo.cash)} USDC</span>
           ) : (
-            <span className="hidden text-xs text-gold md:inline">Devnet</span>
+            <span className="text-xs text-gold">Devnet</span>
           )}
           <ConnectButton />
         </div>

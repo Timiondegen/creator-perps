@@ -65,13 +65,13 @@ export function Markets() {
                 <p className="num text-xl">{compact(hero.creator.followers)}</p>
               </div>
             </div>
-            <div className="mt-4">
+            <div className="mt-4 overflow-hidden">
               <Spark values={hero.history.map((p) => p.v)} up={hero.change24h >= 0} width={520} height={72} />
             </div>
             <p className="mt-3 max-w-xl text-sm text-muted">
               {hero.creator.description} The index is followers, median post views, mentions, and engagement. This chart is the Dec 2 snapshot walked forward by a demo drift, so the number you trade is the real print unless you push a scenario.
             </p>
-            <Link href="/market/inno_sol" className="mt-4 inline rounded-full bg-long px-4 py-2 text-sm font-medium text-ink sm:hidden">
+            <Link href="/market/inno_sol" className="mt-5 inline-block rounded-full bg-long px-4 py-2 text-sm font-medium text-ink sm:hidden">
               Trade INNO-PERP
             </Link>
           </section>
@@ -142,9 +142,11 @@ export function Markets() {
                       <span className="num block text-xs text-muted">{row.creator.ticker}</span>
                     </span>
                   </span>
-                  <span className="num text-sm">{px(row.indexScaled)}</span>
-                  <span className={`num text-sm ${row.change24h >= 0 ? "text-long" : "text-short"}`}>{pct(row.change24h)}</span>
-                  <span className="num text-sm text-muted">{compact(row.creator.followers)}</span>
+                  <span className="grid grid-cols-3 gap-2 md:contents">
+                    <Labeled k="Index" v={px(row.indexScaled)} />
+                    <Labeled k="24h" v={pct(row.change24h)} tone={row.change24h >= 0 ? "long" : "short"} />
+                    <Labeled k="Followers" v={compact(row.creator.followers)} muted />
+                  </span>
                   <Quality quality={row.creator.dataQuality} />
                   <span className="hidden text-right text-xs text-muted md:inline">Trade</span>
                 </Link>
@@ -157,6 +159,16 @@ export function Markets() {
         Bias is a chart prior for the demo, not a verdict on the person. ANSEM, MEOW, and BIGBRAIN are flagged because their posts were stale or missing on Dec 2. Mention counts are blank until an X token refresh fills them.
       </p>
     </div>
+  );
+}
+
+function Labeled({ k, v, tone, muted }: { k: string; v: string; tone?: "long" | "short"; muted?: boolean }) {
+  const toneClass = tone === "long" ? "text-long" : tone === "short" ? "text-short" : muted ? "text-muted" : "";
+  return (
+    <span>
+      <span className="block text-[10px] uppercase tracking-wide text-muted md:hidden">{k}</span>
+      <span className={`num text-sm ${toneClass}`}>{v}</span>
+    </span>
   );
 }
 

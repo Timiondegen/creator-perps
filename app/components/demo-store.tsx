@@ -106,12 +106,14 @@ function scaleQuote(q: Quote, scenario: Scenario): Quote {
   const history = q.history.map((point, i) =>
     i === q.history.length - 1 ? { ...point, v: index } : point,
   );
+  const dayAgo = history[history.length - 25]?.v ?? index;
   return {
     ...q,
     index,
     indexScaled: BigInt(Math.round(Number(q.indexScaled) * ratio)),
     markScaled: BigInt(Math.round(Number(q.markScaled) * ratio)),
     history,
+    change24h: dayAgo ? index / dayAgo - 1 : 0,
   };
 }
 

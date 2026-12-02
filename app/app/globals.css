@@ -61,8 +61,8 @@ body::before {
   z-index: 0;
 }
 
-a { color: inherit; text-decoration: none; }
-button, input { font: inherit; color: inherit; }
+a { text-decoration: none; }
+button, input { font: inherit; }
 button { cursor: pointer; }
 
 ::selection { background: #8dffb8; color: #10120d; }

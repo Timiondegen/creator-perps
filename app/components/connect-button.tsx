@@ -87,7 +87,7 @@ export function ConnectButton() {
                         </span>
                       ) : null}
                     </span>
-                    <span className="text-xs text-muted">{ready ? "Detected" : solflare ? "Install" : "Not detected"}</span>
+                    <span className="text-xs text-muted">{walletStatus(w.readyState, solflare)}</span>
                   </button>
                 </li>
               );
@@ -101,6 +101,12 @@ export function ConnectButton() {
       </Dialog>
     </>
   );
+}
+
+function walletStatus(state: WalletReadyState, solflare: boolean) {
+  if (state === WalletReadyState.Installed) return "Installed";
+  if (state === WalletReadyState.Loadable) return solflare ? "Web wallet" : "Available";
+  return solflare ? "Install" : "Not detected";
 }
 
 function rank(name: string) {
