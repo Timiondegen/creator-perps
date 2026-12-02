@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #090a08;
+  --foreground: #f4f1ea;
+  --card: #12140f;
+  --card-2: #1b1e16;
+  --muted: #b7b1a6;
+  --border: rgba(244, 241, 234, 0.12);
+  --long: #8dffb8;
+  --short: #ff6d7d;
+  --gold: #e4c27a;
+  --ink: #10120d;
+  --primary: #8dffb8;
+  --primary-foreground: #10120d;
+  --ring: #8dffb8;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-long: var(--long);
+  --color-short: var(--short);
+  --color-gold: var(--gold);
+  --color-ink: var(--ink);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-fraunces);
+}
+
+* { box-sizing: border-box; }
+
+html, body { min-height: 100%; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(141, 255, 184, 0.08), transparent 55%),
+    radial-gradient(900px 420px at -10% 20%, rgba(228, 194, 122, 0.06), transparent 50%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  opacity: 0.18;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  z-index: 0;
+}
+
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+
+::selection { background: #8dffb8; color: #10120d; }
+
+.app-shell { position: relative; z-index: 1; }
+
+.num { font-family: var(--font-geist-mono), ui-monospace, monospace; font-variant-numeric: tabular-nums; }

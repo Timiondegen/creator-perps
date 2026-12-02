@@ -1,0 +1,28 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix app -- --hostname 0.0.0.0 --port 43123",
+    "test:math": "cargo test -p creator-perps --lib",
+    "test:program": "NO_DNA=1 anchor test --skip-build --validator legacy",
+    "build:program": "anchor build",
+    "index": "tsx scripts/print-index.ts",
+    "refresh-creators": "tsx scripts/refresh-creators.ts",
+    "keeper": "tsx scripts/keeper.ts",
+    "bootstrap": "tsx scripts/bootstrap-devnet.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "0.32.1",
+    "@creator-perps/core": "file:packages/core",
+    "@solana/spl-token": "0.4.15",
+    "@solana/web3.js": "1.98.4"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "ts-mocha": "^10.0.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.7.3"
+  }
+}

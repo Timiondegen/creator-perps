@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+target
+.anchor
+test-ledger
+.turbo
+.env
+.env.local
+app/.env.local
+keys/deployer.json
+keys/oracle.json
+*.log
+.DS_Store
+coverage
