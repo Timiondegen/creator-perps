@@ -2,7 +2,7 @@
 
 Captured **2 Dec 2026, 12:00 UTC**. Twenty real X accounts. `@inno_sol` is first and is the hero market. Handles are stored lowercase because the on-chain seed only allows lowercase, digits, and underscore.
 
-The attached brief named this list. The numbers in `packages/core/src/creators.json` are the public profile and recent-post sample from that day. Profile photos are the `profile_image_url` values, served through `/api/avatar` so the share card can be exported.
+The numbers in `packages/core/src/creators.json` are the public profile and recent-post sample from that day. Profile photos are the `profile_image_url` values, served through `/api/avatar` so the share card can be exported.
 
 ## How a row was built
 

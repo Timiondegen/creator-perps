@@ -84,11 +84,11 @@ const creators = [
   row({
     handle: "jussy_world", name: "jussy", ticker: "JUSSY-PERP", bias: "long",
     followers: 77441, following: 1822,
-    description: "Wrote the creator-perps tweet this market is built from.",
+    description: "idk wtf Im doing 🤷‍♂️",
     image: "https://pbs.twimg.com/profile_images/2120953481062391808/Y8Z8owgM_normal.jpg",
     posts: [[2637,34],[9281,100],[4719,49],[11728,84],[15337,103]],
     newest: "2026-12-02T10:45:13.000Z", quality: "full",
-    note: "Posted the creator-perps idea on Dec 2.",
+    note: "",
   }),
   row({
     handle: "timiondegen", name: "Timi", ticker: "TIMI-PERP", bias: "long",

@@ -14,9 +14,7 @@ A fresh wallet opened a 3x INNO long, the index moved 10%, and the close paid **
 
 The position left open after that test: [live 3x long](https://explorer.solana.com/tx/61EXHyWR3H3VcXYe5n4RvND8anehEtXB6MFzfL3QyjAXLhGcTawzk1s756otTHt9xphJcKRy9Q65nR3ohTyNupVf?cluster=devnet).
 
-Perpetual futures on X creators. You go long the ones getting louder and short the ones going quiet. Each market's oracle is a **mindshare index** built from followers, median post views, mentions, and engagement. A second board is a set of 24-hour yes/no markets, settled from the same data. The owner is Timi ([@timiondegen](https://x.com/timiondegen)).
-
-The idea came from [@jussy_world](https://x.com/jussy_world): perps on creators, long the ones blowing up, short the ones falling off, settled on views, mentions, and followers. He named [@inno_sol](https://x.com/inno_sol). That market is first.
+Perpetual futures on X creators. You go long the ones getting louder and short the ones going quiet. Each market's oracle is a **mindshare index** built from followers, median post views, mentions, and engagement. A second board is a set of 24-hour yes/no markets, settled from the same data. The idea is by Timi ([@timiondegen](https://x.com/timiondegen)). [@inno_sol](https://x.com/inno_sol) is the first market.
 
 ## Try it
 
@@ -213,7 +211,7 @@ Do not prefix the bearer token with `NEXT_PUBLIC_`. It would be shipped to the b
 
 ## Submission blurb
 
-Creator Perps is a perpetual on each creator's X mindshare, plus 24-hour yes/no markets on views, followers, and mentions. The index is a public formula over a real 2 Dec 2026 snapshot, refreshable from the X API. The Solana program custodies margin in a test USDC vault, prices off a keeper-fed oracle, charges funding, and lets anyone liquidate. The app trades in a no-key demo and can sign on devnet with Solflare. Built during the Perps and Prediction Markets hackathon with AI assistance.
+Creator Perps is Timi's ([@timiondegen](https://x.com/timiondegen)) idea: a perpetual on each creator's X mindshare, plus 24-hour yes/no markets on views, followers, and mentions. The index is a public formula over a real 2 Dec 2026 snapshot, refreshable from the X API. The Solana program custodies margin in a test USDC vault, prices off a keeper-fed oracle, charges funding, and lets anyone liquidate. The app trades in a no-key demo and can sign on devnet with Solflare. Built during the Perps and Prediction Markets hackathon with AI assistance.
 
 ## What's left
 
