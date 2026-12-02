@@ -30,7 +30,8 @@ Switch the header to **Devnet** when you want Solflare to sign a real transactio
 2. Open INNO. Index and mark are separate. The order ticket is market-only. Limit is visible and disabled: that route is where a Phoenix order would go later.
 3. Portfolio. Close, or hit Fade and then Liquidate.
 4. Predict. The eyebrow is "Category · Creators". Yes/no pools, then claim after you settle against the snapshot.
-5. Devnet → Connect. Solflare is first and marked Recommended. Install link goes to solflare.com if the extension is missing.
+5. On X. Open INNO and scroll to the profile, or use the On X tab. It is the 2 Dec public read: real post text where that read returned it, stats only where it did not. @weremeow has no original posts in the file.
+6. Devnet → Connect. Solflare is first and marked Recommended. Install link goes to solflare.com if the extension is missing.
 
 ## How the index works
 
@@ -52,6 +53,14 @@ Refresh the seed, then restart the app:
 ```bash
 X_BEARER_TOKEN=... npm run refresh-creators
 ```
+
+## On X
+
+Each market has a profile panel: avatar, display name, a link to the X account, bio, followers, following, post count, average views and likes of the stored posts, 24h mentions, and follower change since the index print. Under that is the creator's recent posts, each linking to the post. The On X tab is the same posts across the book, newest first, plus a Mentions filter.
+
+Without `X_BEARER_TOKEN` this is the file `data/creators.json`, labeled **Snapshot · 2 Dec 2026**. Post text is copied from that public read. Creators with an empty post list, @weremeow in this file, show stats and a line that a live check needs the token. Mention posts are not in the file. The recent-search call was rejected, and the app does not invent them.
+
+With `X_BEARER_TOKEN` set on the server, `/api/x` reads the X API, caches for a minute, and the page polls. A failed live read falls back to the snapshot. The trading demo does not change.
 
 Print the snapshot the demo is using:
 
@@ -167,8 +176,8 @@ Vercel, using your own account:
 1. Import this repository. Do not change the framework preset from Next.js.
 2. Set **Root Directory** to `app`.
 3. Turn on **Include source files outside of the Root Directory in the Build Step**. The index package lives in `packages/core`, one level above the app.
-4. Leave the environment empty for the demo. Optional: `NEXT_PUBLIC_RPC_URL=https://api.devnet.solana.com`.
-5. Deploy. The site serves the Dec 2 snapshot with no X token and no wallet.
+4. Leave the environment empty for the demo. Optional: `NEXT_PUBLIC_RPC_URL=https://api.devnet.solana.com`. Optional, server-side only: `X_BEARER_TOKEN` turns On X into a polled live read. Do not prefix that token with `NEXT_PUBLIC_`.
+5. Deploy. With no token, the site serves the Dec 2 snapshot, including the On X posts that are in `data/creators.json`.
 
 `vercel.json` at the repo root records the install and build commands for a root-directory setup. The Root Directory setting itself is a project setting, not something the file can force.
 
@@ -198,5 +207,5 @@ Creator Perps is a perpetual on each creator's X mindshare, plus 24-hour yes/no 
 | Thing | Required for |
 | --- | --- |
 | Nothing | Clicking through the demo |
-| `X_BEARER_TOKEN` | Refreshing followers, views, and mentions |
+| `X_BEARER_TOKEN` | Refreshing the index, and the live On X feed |
 | A devnet wallet with SOL, and the key you want as upgrade authority | Deploying and keeping the oracle warm |

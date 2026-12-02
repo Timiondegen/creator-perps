@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { refreshCreator, type Creator } from "@creator-perps/core";
+import { fetchLiveBoard, refreshCreator, type Creator } from "@creator-perps/core";
 
 /**
  * Pull a fresh X snapshot into packages/core/src/creators.json.
@@ -42,3 +42,24 @@ doc.creators = next;
 doc.capturedAt = new Date().toISOString();
 writeFileSync(path, JSON.stringify(doc, null, 2) + "\n");
 console.log(`wrote ${path}`);
+
+if (!only) {
+  try {
+    const board = await fetchLiveBoard(token);
+    writeFileSync(
+      "data/creators.json",
+      JSON.stringify(
+        {
+          capturedAt: board.capturedAt,
+          note: "Rewritten by npm run refresh-creators from the X API. Mention posts are fetched live and are not stored here.",
+          profiles: board.profiles,
+        },
+        null,
+        2,
+      ) + "\n",
+    );
+    console.log(`wrote data/creators.json (${board.profiles.length} profiles)`);
+  } catch (err) {
+    console.error(`left data/creators.json: ${(err as Error).message}`);
+  }
+}

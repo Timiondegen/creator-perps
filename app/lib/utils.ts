@@ -42,6 +42,29 @@ export function pct(x: number, digits = 1) {
   return `${sign}${(x * 100).toFixed(digits)}%`;
 }
 
+export function signedCount(n: number | null) {
+  if (n == null) return "—";
+  const abs = Math.abs(n).toLocaleString("en-US");
+  if (n > 0) return `+${abs}`;
+  if (n < 0) return `-${abs}`;
+  return "0";
+}
+
+export function stamp(iso: string) {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return (
+    new Intl.DateTimeFormat("en-GB", {
+      day: "numeric",
+      month: "short",
+      hour: "2-digit",
+      minute: "2-digit",
+      timeZone: "UTC",
+      hourCycle: "h23",
+    }).format(date) + " UTC"
+  );
+}
+
 export function compact(n: number) {
   return Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n);
 }

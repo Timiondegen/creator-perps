@@ -49,4 +49,8 @@ X_BEARER_TOKEN=... npm run refresh-creators
 X_BEARER_TOKEN=... npm run refresh-creators -- inno_sol
 ```
 
-The script keeps each ticker and bias, rewrites followers, photos, impressions, engagement, and mentions, and stamps a new `capturedAt`. Then restart the app. The keeper (`npm run keeper`) pushes the new prints on chain.
+The script keeps each ticker and bias, rewrites followers, photos, impressions, engagement, and mentions, and stamps a new `capturedAt`. A full refresh also rewrites `data/creators.json`, which is the On X snapshot: display name, bio, follower counts, and the text of recent original posts. Then restart the app. The keeper (`npm run keeper`) pushes the new prints on chain.
+
+## On X snapshot
+
+`data/creators.json` is a second public read from the same day, used by the profile panel and the On X tab. It is not the oracle. `followerChange` is that read's follower count minus the index row. `mentions24h` is null. @weremeow's post list is empty because the read returned no original posts. Mention posts are absent on purpose: the search endpoint was rejected, and the file does not contain stand-in posts.

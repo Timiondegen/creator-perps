@@ -11,6 +11,7 @@ const links = [
   { href: "/", label: "Markets" },
   { href: "/predict", label: "Predict" },
   { href: "/portfolio", label: "Portfolio" },
+  { href: "/live", label: "On X" },
 ];
 
 export function Header() {
@@ -50,12 +51,14 @@ export function Header() {
         </div>
       </div>
       <div className="flex items-center gap-2 border-t border-border px-4 py-2 sm:hidden">
-        {links.map((l) => (
-          <Link key={l.href} href={l.href} className="rounded-full bg-white/5 px-3 py-1 text-xs">
-            {l.label}
-          </Link>
-        ))}
-        <div className="ml-auto flex rounded-full border border-border p-0.5 text-xs">
+        <div className="flex min-w-0 flex-1 gap-2 overflow-x-auto">
+          {links.map((l) => (
+            <Link key={l.href} href={l.href} className="shrink-0 rounded-full bg-white/5 px-3 py-1 text-xs">
+              {l.label}
+            </Link>
+          ))}
+        </div>
+        <div className="flex shrink-0 rounded-full border border-border p-0.5 text-xs">
           <ModeButton mode="demo" current={demo.mode} onClick={demo.setMode} />
           <ModeButton mode="devnet" current={demo.mode} onClick={demo.setMode} />
         </div>

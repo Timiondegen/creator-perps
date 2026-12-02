@@ -2,6 +2,7 @@
 
 import { Avatar } from "@/components/avatar";
 import { useDemo, valuePosition } from "@/components/demo-store";
+import { OnXPanel } from "@/components/on-x";
 import { ShareCard } from "@/components/share-card";
 import { Spark } from "@/components/spark";
 import { Button } from "@/components/ui/button";
@@ -186,6 +187,7 @@ export function MarketView({ handle }: { handle: string }) {
             />
           </div>
         ) : null}
+        <OnXPanel handle={c.handle} />
       </div>
 
       <aside className="h-fit rounded-3xl border border-border bg-card p-4 lg:sticky lg:top-20">
