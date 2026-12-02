@@ -122,18 +122,27 @@ The integration test, in one pass:
 
 ## Deploy to devnet
 
-You need a wallet with devnet SOL. The public airdrop often refuses. If it does, use a faucet you trust and send the SOL to `keys/deployer.json`.
+`solana airdrop` and `requestAirdrop` on `https://api.devnet.solana.com` return HTTP 410. The faucet is closed on that cluster. [faucet.solana.com](https://faucet.solana.com) is the replacement, and it asks you to sign in with GitHub before it will send SOL. This checkout could not get any devnet SOL without that login.
+
+The deployer key for this machine is `keys/deployer.json` (gitignored). Fund this address with **at least 5 SOL**. The program binary needs about 2.16 SOL of rent, and deploy holds a second copy in a buffer until the upload finishes:
+
+`8ZqG8yWG5CgmYhbcdhrtQBCRtg4f6XjDeu7TtiLrkuSs`
+
+On [faucet.solana.com](https://faucet.solana.com), choose Devnet, paste that address, and request SOL. Two requests may be required. Then, from this checkout:
 
 ```bash
-solana config set --url devnet
-solana-keygen new -o keys/deployer.json --no-bip39-passphrase
-# fund that address
-anchor build
-anchor deploy --provider.cluster devnet
+solana config set --url https://api.devnet.solana.com --keypair keys/deployer.json
+solana balance
+anchor deploy --provider.cluster devnet --provider.wallet keys/deployer.json
 ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
   ANCHOR_WALLET=keys/deployer.json \
   npm run bootstrap
+ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
+  ANCHOR_WALLET=keys/deployer.json \
+  npm run keeper
 ```
+
+If you would rather the upgrade authority be a key you generated, replace `keys/deployer.json` before `anchor deploy`. The program address stays `2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ` as long as `keys/creator-perps-keypair.json` is the program id.
 
 Bootstrap creates the config, mints test USDC into the vault, creates the 20 markets, and writes the snapshot prices. Faucet is on, 2,000 USDC per call, oracle staleness 1 hour.
 
@@ -147,7 +156,21 @@ ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
 
 The admin is also allowed to push a price, which is what bootstrap uses. Set the oracle to a dedicated key with `set_oracle` before anyone else should be publishing.
 
-In the app, set `NEXT_PUBLIC_RPC_URL` if you don't want the public devnet endpoint, switch to Devnet, connect Solflare (network set to Devnet), and open a position. You need to have used the faucet first so the test-USDC account exists. The in-app faucet on the portfolio page is the demo book. The on-chain faucet is the program instruction.
+The app already talks to public devnet when you switch the header to Devnet. Set `NEXT_PUBLIC_RPC_URL` only if you want a different RPC. Connect Solflare with the wallet set to Devnet, then open a position. The trader needs test USDC from the program faucet first. The faucet button on the portfolio page fills the demo book, not a devnet wallet.
+
+## Public site
+
+Demo mode is the default and needs no environment variables. A production build is `npm run build --prefix app`, then `npm run start --prefix app`.
+
+Vercel, using your own account:
+
+1. Import this repository. Do not change the framework preset from Next.js.
+2. Set **Root Directory** to `app`.
+3. Turn on **Include source files outside of the Root Directory in the Build Step**. The index package lives in `packages/core`, one level above the app.
+4. Leave the environment empty for the demo. Optional: `NEXT_PUBLIC_RPC_URL=https://api.devnet.solana.com`.
+5. Deploy. The site serves the Dec 2 snapshot with no X token and no wallet.
+
+`vercel.json` at the repo root records the install and build commands for a root-directory setup. The Root Directory setting itself is a project setting, not something the file can force.
 
 ## Two-minute demo
 
@@ -163,7 +186,7 @@ Creator Perps is a perpetual on each creator's X mindshare, plus 24-hour yes/no 
 
 ## What's left
 
-- A funded devnet deploy. The program, the tests, and the bootstrap script are here. The public airdrop is the step that usually fails, and this checkout has not been deployed.
+- A funded devnet deploy. Send at least 5 SOL to `8ZqG8yWG5CgmYhbcdhrtQBCRtg4f6XjDeu7TtiLrkuSs` from [faucet.solana.com](https://faucet.solana.com), then run the deploy commands above. The program, the local validator test, and the bootstrap script are ready.
 - Mention counts, once a bearer token can call recent search counts.
 - Charging funding inside the demo book. The program already does.
 - Deposits instead of a program-minted vault, and a real Phoenix hedge for the imbalance.

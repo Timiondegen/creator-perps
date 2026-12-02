@@ -2,6 +2,7 @@
 
 import { Avatar } from "@/components/avatar";
 import { useDemo, valuePosition } from "@/components/demo-store";
+import { ShareCard } from "@/components/share-card";
 import { Button } from "@/components/ui/button";
 import { money, pct, px } from "@/lib/utils";
 import { SEED_MARKETS, question } from "@creator-perps/core";
@@ -53,7 +54,24 @@ export function Portfolio() {
                   {valued.liquidatable ? (
                     <Button size="sm" variant="short" onClick={() => demo.liquidate(position.handle)}>Liquidate</Button>
                   ) : null}
-                  <Link href={`/market/${position.handle}`} className="ml-auto self-center text-xs text-muted">Card</Link>
+                  <Link href={`/market/${position.handle}`} className="ml-auto self-center text-xs text-muted">Market</Link>
+                </div>
+                <div className="mt-4">
+                  <ShareCard
+                    name={quote.creator.name}
+                    avatar={quote.creator.profileImageUrl}
+                    ticker={quote.creator.ticker}
+                    side={position.side === 0 ? "LONG" : "SHORT"}
+                    leverage={position.leverage}
+                    pnlRaw={valued.pricePnl}
+                    pnlPct={valued.pnlPct}
+                    history={quote.history.map((p) => p.v)}
+                    size={BigInt(position.notional)}
+                    entry={BigInt(position.entryPrice)}
+                    mark={quote.markScaled}
+                    margin={BigInt(position.collateral)}
+                    liq={valued.liq}
+                  />
                 </div>
               </li>
             );
