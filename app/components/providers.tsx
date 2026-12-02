@@ -5,10 +5,10 @@ import { WalletAdapterNetwork } from "@solana/wallet-adapter-base";
 import { ConnectionProvider, WalletProvider } from "@solana/wallet-adapter-react";
 import { PhantomWalletAdapter } from "@solana/wallet-adapter-phantom";
 import { SolflareWalletAdapter } from "@solana/wallet-adapter-solflare";
-import { clusterApiUrl } from "@solana/web3.js";
+import { RPC_URL } from "@/lib/program";
 import { useMemo, type ReactNode } from "react";
 
-const endpoint = process.env.NEXT_PUBLIC_RPC_URL || clusterApiUrl(WalletAdapterNetwork.Devnet);
+const endpoint = RPC_URL;
 
 export function Providers({ children }: { children: ReactNode }) {
   const wallets = useMemo(

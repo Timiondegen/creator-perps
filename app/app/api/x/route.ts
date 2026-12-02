@@ -6,9 +6,14 @@ export const runtime = "nodejs";
 type Cache = { at: number; body: ReturnType<typeof snapshotBoard> };
 const g = globalThis as typeof globalThis & { __creatorPerpsX?: Cache };
 
+function bundledSnapshot() {
+  return snapshotBoard();
+}
+
 export async function GET(request: Request) {
   const token = process.env.X_BEARER_TOKEN?.trim();
-  if (!token) return Response.json(snapshotBoard());
+  // No server token: /live stays on data/creators.json. Do not call the X API.
+  if (!token) return Response.json(bundledSnapshot());
 
   const refresh = new URL(request.url).searchParams.get("refresh") === "1";
   const cached = g.__creatorPerpsX;
@@ -21,6 +26,6 @@ export async function GET(request: Request) {
     g.__creatorPerpsX = { at: Date.now(), body };
     return Response.json(body);
   } catch {
-    return Response.json(snapshotBoard());
+    return Response.json(bundledSnapshot());
   }
 }

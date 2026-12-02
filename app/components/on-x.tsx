@@ -16,6 +16,12 @@ import {
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 
+function isBoard(value: unknown): value is XBoard {
+  if (!value || typeof value !== "object") return false;
+  const board = value as XBoard;
+  return (board.source === "live" || board.source === "snapshot") && Array.isArray(board.profiles);
+}
+
 function useXBoard() {
   const [board, setBoard] = useState<XBoard>(() => snapshotBoard());
   const [loading, setLoading] = useState(false);
@@ -24,9 +30,11 @@ function useXBoard() {
     setLoading(true);
     try {
       const res = await fetch(refresh ? "/api/x?refresh=1" : "/api/x");
-      if (res.ok) setBoard((await res.json()) as XBoard);
+      if (!res.ok) return;
+      const body: unknown = await res.json();
+      if (isBoard(body)) setBoard(body);
     } catch {
-      // Keep the snapshot already on screen.
+      // Keep the bundled snapshot already on screen.
     } finally {
       setLoading(false);
     }

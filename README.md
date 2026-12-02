@@ -2,7 +2,7 @@
 
 Built during the Solana Foundation [Perps and Prediction Markets](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) hackathon, with AI assistance.
 
-**Live demo:** [neil-ending-involve-included.trycloudflare.com](https://neil-ending-involve-included.trycloudflare.com)
+**Live demo:** the Vercel deployment. Import steps are in [Public site](#public-site). A trycloudflare tunnel is not part of this repo and will expire.
 
 **Devnet program:** [`2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ`](https://explorer.solana.com/address/2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ?cluster=devnet)
 
@@ -147,7 +147,7 @@ The program is on devnet at `2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ`. Conf
 
 Switch the header to Devnet. Portfolio reads open positions from the cluster. No key is required to look. Connect Solflare on Devnet to trade. The program faucet mints 2,000 test USDC per call. The Faucet button in Demo mode only fills the demo book.
 
-Keep the index inside the one-hour staleness window:
+The index has to stay inside the one-hour staleness window. GitHub Actions does that on a 10-minute schedule. Locally, the same script is:
 
 ```bash
 ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
@@ -155,21 +155,53 @@ ANCHOR_PROVIDER_URL=https://api.devnet.solana.com \
   npm run keeper
 ```
 
+`ANCHOR_WALLET` is a gitignored keypair file. `KEEPER_KEYPAIR`, when set, is that same file's JSON array and takes priority. The script never writes the key. With `X_BEARER_TOKEN` set it refreshes each creator from the X API, then pushes. With no token it pushes the bundled snapshot.
+
 The admin is the oracle. `set_oracle` can point that at another key later. A fresh deploy, if you ever need one, is `anchor deploy` then `npm run bootstrap` with the same env. The program address stays put as long as `keys/creator-perps-keypair.json` is the program id.
+
+### Keeper on GitHub Actions
+
+Workflow: [`.github/workflows/keeper.yml`](.github/workflows/keeper.yml). It runs on `cron: */10 * * * *` and on **workflow_dispatch**. GitHub may start a scheduled run a few minutes late. Overlapping runs wait, they do not cancel the one in progress.
+
+Add the secrets at `https://github.com/Timiondegen/creator-perps/settings/secrets/actions` → **New repository secret**. Actions has to be enabled on the repository (Actions tab → enable workflows) or the schedule never fires.
+
+| Secret | Required | Value |
+| --- | --- | --- |
+| `KEEPER_KEYPAIR` | Yes | The JSON array inside `keys/deployer.json` from the machine that deployed this devnet program. That key is the admin, and the admin is the oracle. Paste the array itself, `[1,2,3,…]`, with no surrounding quotes and no filename. |
+| `X_BEARER_TOKEN` | No | An X API bearer token. Omit it and each run pushes the 2 Dec 2026 snapshot. Set it and the run refreshes mindshare first. This is the same token as `npm run refresh-creators`. Do not create a `NEXT_PUBLIC_` copy. |
+
+`keys/deployer.json` was written by the deploy agent `bc-d694a92d-f01f-5390-a4f5-f69141779864` and is gitignored. It is not in this repository. The keeper wallet also needs a little devnet SOL for fees: 20 updates every 10 minutes is a fraction of a SOL per day, and a drained fee payer skips those updates.
 
 ## Public site
 
-Demo mode is the default and needs no environment variables. A production build is `npm run build --prefix app`, then `npm run start --prefix app`.
+Demo mode is the default and needs no environment variables. The devnet program, config, and test USDC mint are the defaults of `NEXT_PUBLIC_PROGRAM_ID`, `NEXT_PUBLIC_CONFIG_ADDRESS`, and `NEXT_PUBLIC_USDC_MINT` in `app/lib/program.ts`. `/live` and `/api/x` serve `data/creators.json` whenever `X_BEARER_TOKEN` is absent, and a failed live read falls back to that same snapshot.
 
-Vercel, using your own account:
+A production build is `npm run build --prefix app`, then `npm run start --prefix app`.
 
-1. Import this repository. Do not change the framework preset from Next.js.
-2. Set **Root Directory** to `app`.
-3. Turn on **Include source files outside of the Root Directory in the Build Step**. The index package lives in `packages/core`, one level above the app.
-4. Leave the environment empty for the demo. Optional: `NEXT_PUBLIC_RPC_URL=https://api.devnet.solana.com`. Optional, server-side only: `X_BEARER_TOKEN` turns On X into a polled live read. Do not prefix that token with `NEXT_PUBLIC_`.
-5. Deploy. With no token, the site serves the Dec 2 snapshot, including the On X posts that are in `data/creators.json`.
+Vercel Hobby (free) is enough. Do not add a Vercel Cron; the keeper is the GitHub Action above. Hobby crons are daily.
 
-`vercel.json` at the repo root records the install and build commands for a root-directory setup. The Root Directory setting itself is a project setting, not something the file can force.
+One-click import, using your own Vercel account:
+
+1. [Import the Git repository](https://vercel.com/new). Pick `Timiondegen/creator-perps`.
+2. **Framework Preset:** Next.js. Leave the detected preset.
+3. **Root Directory:** `app`. Use Edit, choose `app`, and continue.
+4. Turn **Include source files outside of the Root Directory in the Build Step** on. The index package is `packages/core` and the On X snapshot is `data/creators.json`, both one level above `app`. If the import screen hides the checkbox, it is later at Project → Settings → Build and Deployment → Root Directory.
+5. **Environment Variables:** leave the list empty. No key is required to view or to trade from a browser wallet.
+6. Deploy.
+
+`app/vercel.json` sets the framework, install command `npm ci --legacy-peer-deps`, and build command `npm run build`. Leave those as they are. Plain `npm install` on current npm tries to rewrite the lockfile around optional Solana peers. Do not set the root directory to the repository root: the Next app is not there.
+
+Optional environment variables, only if you want to override the defaults:
+
+| Name | Where it is read | Default when unset |
+| --- | --- | --- |
+| `NEXT_PUBLIC_PROGRAM_ID` | browser and server | `2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ` |
+| `NEXT_PUBLIC_CONFIG_ADDRESS` | server | `FPcKRPyHCwGqaPh4PFC6Cp8eDDcJPXBhkohKwCX2fiGp` |
+| `NEXT_PUBLIC_USDC_MINT` | server | `FUrnh3Pj5XZXZSjJrgnQEUAnBsZB2RT4CFqduvdjTJiz` |
+| `NEXT_PUBLIC_RPC_URL` | browser and server | `https://api.devnet.solana.com` |
+| `X_BEARER_TOKEN` | server only | unset, so `/live` stays on the bundled snapshot |
+
+Do not prefix the bearer token with `NEXT_PUBLIC_`. It would be shipped to the browser.
 
 ## Two-minute demo
 
@@ -195,6 +227,6 @@ Creator Perps is a perpetual on each creator's X mindshare, plus 24-hour yes/no 
 
 | Thing | Required for |
 | --- | --- |
-| Nothing | Clicking through the demo |
-| `X_BEARER_TOKEN` | Refreshing the index, and the live On X feed |
-| A devnet wallet with SOL, and the key you want as upgrade authority | Deploying and keeping the oracle warm |
+| Nothing | Clicking through the demo, including `/live` on the bundled snapshot |
+| `X_BEARER_TOKEN` | Refreshing the index, and turning On X into a live read |
+| `KEEPER_KEYPAIR` (the `keys/deployer.json` array) plus a little devnet SOL | The 10-minute oracle job |

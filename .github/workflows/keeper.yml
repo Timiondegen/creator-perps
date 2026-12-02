@@ -1,0 +1,55 @@
+# Pushes the mindshare index on devnet. The signing key stays in the
+# KEEPER_KEYPAIR Actions secret (a JSON array). It is never written to the repo.
+name: Keeper
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: keeper
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  push-index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check keeper secret
+        env:
+          KEEPER_KEYPAIR: ${{ secrets.KEEPER_KEYPAIR }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: |
+          if [ -z "$KEEPER_KEYPAIR" ]; then
+            echo "Add repository secret KEEPER_KEYPAIR: the JSON array from keys/deployer.json."
+            echo "That file is gitignored. Do not commit it."
+            exit 1
+          fi
+          if [ -z "$X_BEARER_TOKEN" ]; then
+            echo "X_BEARER_TOKEN is unset. This run pushes the bundled snapshot."
+          else
+            echo "X_BEARER_TOKEN is set. This run refreshes from the X API first."
+          fi
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Push mindshare prices
+        env:
+          KEEPER_KEYPAIR: ${{ secrets.KEEPER_KEYPAIR }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          ANCHOR_PROVIDER_URL: https://api.devnet.solana.com
+        run: npm run keeper

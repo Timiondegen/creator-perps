@@ -1,10 +1,8 @@
 import { creatorByHandle, liquidationPrice, pnl } from "@creator-perps/core";
-import { PROGRAM_ID } from "@/lib/program";
-import published from "../../../../data/devnet.json";
+import { CONFIG_ADDRESS, PROGRAM_ID, RPC_URL, USDC_MINT } from "@/lib/program";
+import idl from "../../../public/idl/creator_perps.json";
 import { AnchorProvider, Program, type Idl } from "@coral-xyz/anchor";
 import { Connection, Keypair, PublicKey } from "@solana/web3.js";
-import { readFileSync } from "node:fs";
-import path from "node:path";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -26,12 +24,7 @@ type MarketRaw = {
   markPrice: { toString(): string };
 };
 
-const endpoint = process.env.NEXT_PUBLIC_RPC_URL || "https://api.devnet.solana.com";
-
-function readIdl() {
-  const file = path.join(process.cwd(), "public/idl/creator_perps.json");
-  return JSON.parse(readFileSync(file, "utf8")) as Idl;
-}
+const endpoint = RPC_URL;
 
 export async function GET() {
   try {
@@ -47,7 +40,7 @@ export async function GET() {
       } as never,
       { commitment: "confirmed" },
     );
-    const program = new Program(readIdl(), provider) as unknown as {
+    const program = new Program(idl as Idl, provider) as unknown as {
       account: {
         market: { all: () => Promise<{ publicKey: PublicKey; account: MarketRaw }[]> };
         position: { all: () => Promise<{ publicKey: PublicKey; account: Raw }[]> };
@@ -97,13 +90,22 @@ export async function GET() {
       cluster: "devnet",
       programId: programId.toBase58(),
       rpc: endpoint,
-      config: published.config,
-      mint: published.mint,
+      config: CONFIG_ADDRESS,
+      mint: USDC_MINT,
       positions,
     });
   } catch (err) {
     return Response.json(
-      { ok: false, cluster: "devnet", programId: PROGRAM_ID, positions: [], error: err instanceof Error ? err.message : "Devnet read failed." },
+      {
+        ok: false,
+        cluster: "devnet",
+        programId: PROGRAM_ID,
+        config: CONFIG_ADDRESS,
+        mint: USDC_MINT,
+        rpc: endpoint,
+        positions: [],
+        error: err instanceof Error ? err.message : "Devnet read failed.",
+      },
       { status: 200 },
     );
   }
