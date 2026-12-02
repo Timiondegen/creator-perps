@@ -1,8 +1,20 @@
 # Creator Perps
 
-Perpetual futures on X creators. You go long the ones getting louder and short the ones going quiet. Each market's oracle is a **mindshare index** built from followers, median post views, mentions, and engagement. A second board is a set of 24-hour yes/no markets, settled from the same data.
+Built during the Solana Foundation [Perps and Prediction Markets](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) hackathon, with AI assistance.
 
-This is a hackathon MVP for the Solana Foundation [Perps and Prediction Markets](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) track. It was built during the hackathon with AI assistance. The owner is Timi ([@timiondegen](https://x.com/timiondegen)).
+**Live demo:** [neil-ending-involve-included.trycloudflare.com](https://neil-ending-involve-included.trycloudflare.com)
+
+**Devnet program:** [`2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ`](https://explorer.solana.com/address/2UVYQjrtk8fbDUwu8JPMDcahRZ7vnUmTJNw9S5pgsrKJ?cluster=devnet)
+
+A fresh wallet opened a 3x INNO long, the index moved 10%, and the close paid **$666.50** ($500 margin + $166.50).
+
+- [Open](https://explorer.solana.com/tx/51R6dmn914W83FnqXtVf1ULiKNHk4Ku9JZo5tTKkYShVUhXRiPxD6UWTt1KSkeRR6aHL4GEFMYLYAEX5AgTPwoYt?cluster=devnet)
+- [Index update](https://explorer.solana.com/tx/5KfidXtkepbQLaddW6fR4pusQuwwXteQr8fCoDFrSCnTzNHzFjSMJA6M3kAL6HWQHHrBgNtmNDBbyYuDuypPxuV2?cluster=devnet)
+- [Close](https://explorer.solana.com/tx/3Ce1Nb3BhiZjkfwqxQMtdqe2iJVJKEXh1Qg2aKSEEp2UyL29he8UXAXWQmrJJvJoDqz3YWyWqBQb32xybXXLRrqG?cluster=devnet)
+
+The position left open after that test: [live 3x long](https://explorer.solana.com/tx/61EXHyWR3H3VcXYe5n4RvND8anehEtXB6MFzfL3QyjAXLhGcTawzk1s756otTHt9xphJcKRy9Q65nR3ohTyNupVf?cluster=devnet).
+
+Perpetual futures on X creators. You go long the ones getting louder and short the ones going quiet. Each market's oracle is a **mindshare index** built from followers, median post views, mentions, and engagement. A second board is a set of 24-hour yes/no markets, settled from the same data. The owner is Timi ([@timiondegen](https://x.com/timiondegen)).
 
 The idea came from [@jussy_world](https://x.com/jussy_world): perps on creators, long the ones blowing up, short the ones falling off, settled on views, mentions, and followers. He named [@inno_sol](https://x.com/inno_sol). That market is first.
 
@@ -22,7 +34,7 @@ You start with $5,000 of demo USDC and a 3x long on INNO-PERP. Margin is $500, s
 
 On a market page, **Rally** lifts every index 12%. **Fade** cuts them 30%, which pushes that 3x long through the 8% maintenance band so you can liquidate it. **Base** puts the tape back.
 
-Switch the header to **Devnet** when you want Solflare to sign a real transaction. Until the program is bootstrapped on a cluster, that button explains the missing step instead of pretending a trade landed.
+Switch the header to **Devnet** when you want Solflare to sign a real transaction. Portfolio then reads the open positions on the cluster above. Connect Solflare with the wallet set to Devnet. The program faucet mints test USDC.
 
 ## What a judge can click through
 

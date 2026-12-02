@@ -9,9 +9,7 @@ test-ledger
 .env
 .env.local
 app/.env.local
-keys/deployer.json
-keys/oracle.json
-keys/trader.json
+keys/*.json
 *.log
 .DS_Store
 coverage
