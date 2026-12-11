@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T05:08:28.051Z",
+  "capturedAt": "2026-12-11T11:12:57.899Z",
   "note": "Public X read on 11 Dec 2026. Post text is copied from those posts. @weremeow returned no original posts. Mention posts are not in this file. followerChange is the X follower count minus the index snapshot taken the same morning.",
   "profiles": [
     {
@@ -11,30 +11,38 @@
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1886490902677344256/j-Bm32EK_normal.jpg",
       "followers": 15714,
       "following": 1169,
-      "tweetCount": 34668,
+      "tweetCount": 34679,
       "posts": [
+        {
+          "id": "2131324353950142878",
+          "text": "tbh @solana bio goes hard 🥶 https://t.co/td4GgqH4r7 https://t.co/GHjmpMSouk",
+          "createdAt": "2026-12-11T09:44:58.000Z",
+          "likeCount": 48,
+          "viewCount": 1075,
+          "url": "https://x.com/inno_sol/status/2131324353950142878"
+        },
         {
           "id": "2131104500928712987",
           "text": "Quantum is here on solana\n\nlet me explain,\n\nyou can get exposure to the main companies involved in quantum security with just one single buy\n\nso with 1 QUANTUM (the basket from @useDiversiFi) you get exposure to NVDA, GOOGL, ZEC, Quantus, IBM etc.\n\ni really believe this is one of the best trades entering 2027 (especially how cheap and promising are some stocks like NVDA or GOOGL)\n\nquantumlana is real",
           "createdAt": "2026-12-10T19:11:21.000Z",
-          "likeCount": 55,
-          "viewCount": 2076,
+          "likeCount": 63,
+          "viewCount": 2400,
           "url": "https://x.com/inno_sol/status/2131104500928712987"
         },
         {
           "id": "2131066354589409319",
           "text": "what i use on solana\n\nDeFi: @kamino, @onrefinance, @hylo_so\n\nPerps: @PhoenixTrade, @ImperialPerps \n\nTokenization: @xStocksFi, @Backpack, @PreStocks\n\nLPing: @MeteoraAG \n\nPrivacy: @UmbraPrivacy \n\nMobile: @solanamobile\n\nPrediction Markets: @world_xyz\n\nCollectibles: @Collector_Crypt\n\nLiquid Staking (LST): @sanctumso\n\nPayments: @flipcash, @SP3NDdotshop\n\nCrypto Cards & Neobanks: @KASTxyz, @altitude\n\nDEX/Swap:  @kamino_swap, @useDiversiFi\n\nOnramps & Offramps: @moonpay\n\nAI: @obzidian_ai, @PayBox \n\nWallets: @solflare\n\nData: @PythNetwork, @birdeye_so \n\nim sure i forgot something, what did i miss?",
           "createdAt": "2026-12-10T16:39:46.000Z",
-          "likeCount": 115,
-          "viewCount": 3299,
+          "likeCount": 125,
+          "viewCount": 3789,
           "url": "https://x.com/inno_sol/status/2131066354589409319"
         },
         {
           "id": "2130993962240319885",
           "text": "📁 Solana\n┃\n┣ 📁 Ecosystem\n┃ ┣ DeFi\n┃ ┣ Trading\n┃ ┣ Perps\n┃ ┣ Stablecoins\n┃ ┣ Payments\n┃ ┣ Tokenization\n┃ ┣ Tokenized Stocks\n┃ ┣ RWA\n┃ ┣ Prediction Markets\n┃ ┣ DePIN\n┃ ┣ AI & Agents\n┃ ┣ Privacy\n┃ ┣ Consumer\n┃ ┣ Mobile (Seeker)\n┃ ┣ Gaming\n┃ ┣ NFTs\n┃ ┗ Collectibles\n┃\n┣ 📁 DeFi\n┃ ┣ DEXs & Aggregators\n┃ ┣ Lending & Borrowing\n┃ ┣ Liquid Staking (LSTs)\n┃ ┣ Yield & Vaults\n┃ ┣ Launchpads\n┃ ┗ Bridges\n┃\n┣ 📁 Network\n┃ ┣ Core Protocol\n┃ ┣ Alpenglow\n┃ ┣ Post-Quantum\n┃ ┣ Validators\n┃ ┣ Clients\n┃ ┣ Infrastructure\n┃ ┣ RPC\n┃ ┣ MEV\n┃ ┣ Security\n┃ ┗ Governance\n┃\n┣ 📁 Institutions\n┃ ┣ SOL ETFs\n┃ ┣ Treasury Companies\n┃ ┣ Banks & Payment Giants\n┃ ┣ Asset Managers\n┃ ┣ Tokenized Funds\n┃ ┗ Regulation\n┃\n┣ 📁 Money\n┃ ┣ Crypto Cards\n┃ ┣ Neobanks\n┃ ┣ Onramps & Offramps\n┃ ┣ Remittances\n┃ ┗ Stablecoin Issuers\n┃\n┣ 📁 AI\n┃ ┣ Agents\n┃ ┣ Agent Payments (x402)\n┃ ┣ AI Trading Bots\n┃ ┗ AI Dev Tools\n┃\n┣ 📁 Projects\n┃ ┣ Protocols\n┃ ┣ Infrastructure\n┃ ┣ Data\n┃ ┣ Wallets\n┃ ┣ Developer Tools\n┃ ┣ Consumer Apps\n┃ ┗ Startups\n┃\n┣ 📁 Community\n┃ ┣ Builders\n┃ ┣ Developers\n┃ ┣ Traders\n┃ ┣ Creators\n┃ ┣ DAOs\n┃ ┣ Superteam\n┃ ┣ Regional Hubs\n┃ ┣ Education\n┃ ┗ Contributors\n┃\n┣ 📁 Build\n┃ ┣ Hackathons\n┃ ┣ Grants\n┃ ┣ Bounties\n┃ ┣ Accelerators\n┃ ┣ Open Source\n┃ ┣ Resources\n┃ ┣ Mentorship\n┃ ┣ Vibe Coding\n┃ ┗ Showcase\n┃\n┣ 📁 Culture\n┃ ┣ Solana CT\n┃ ┣ Memecoins\n┃ ┣ Internet Capital Markets\n┃ ┣ Trading\n┃ ┣ NFTs\n┃ ┣ Content\n┃ ┣ Creators\n┃ ┗ IRL\n┃\n┣ 📁 Media\n┃ ┣ News Pages\n┃ ┣ Podcasts\n┃ ┣ Newsletters\n┃ ┗ Analytics & Dashboards\n┃\n┣ 📁 Opportunities\n┃ ┣ Jobs\n┃ ┣ Grants\n┃ ┣ Bounties\n┃ ┣ Hackathons\n┃ ┣ Funding\n┃ ┗ Partnerships\n┃\n┗ 📁 Events\n  ┣ Breakpoint\n  ┣ Accelerate\n  ┣ Solana Summits\n  ┣ Hacker Houses\n  ┣ Hackathons\n  ┣ Conferences\n  ┣ Meetups\n  ┣ Demo Days\n  ┗ Workshops\n\nsolana.",
           "createdAt": "2026-12-10T11:52:07.000Z",
-          "likeCount": 188,
-          "viewCount": 7644,
+          "likeCount": 215,
+          "viewCount": 9511,
           "url": "https://x.com/inno_sol/status/2130993962240319885"
         },
         {
@@ -42,16 +50,8 @@
           "text": "@solflare @MoneyGram @solana answering your questions \n\nhttps://t.co/UFs2D7IX6r",
           "createdAt": "2026-12-09T19:08:03.000Z",
           "likeCount": 1,
-          "viewCount": 282,
+          "viewCount": 293,
           "url": "https://x.com/inno_sol/status/2130741280749580589"
-        },
-        {
-          "id": "2130741132065984747",
-          "text": "answering common questions about the @solflare x @MoneyGram offramp:\n\n> Where? 🌎\n170+ countries, 480k+ MoneyGram locations (=almost everywhere in the world)\n\n> Fees? 💴\n$0 MoneyGram cash out fees for Solflare users until dec 31, 2026\nSolana onchain fees are essentially 0 (under a cent in SOL)\nthe exchange rate is shown in the quote before you confirm\ne.g. in my video 500 USDC -> 450.7 EURO\n\n> KYC? 🪪\nyes. MoneyGram verifies your ID inside the app, then you show the same ID at the counter with your reference number\n\n> Limits? 🚫\nup to $2,500 USDC per transaction (min $5)\n\n> Duration? ⏳\nliterally instant. under 2 minutes for the whole process\n\n> How? ❓\nopen Solflare > Withdraw > MoneyGram > enter USDC amount > verify > sign > get an 8 digit reference number > collect cash at a participating location\n\n> Which tokens? 🪙\nUSDC on @solana only\na little SOL for the network fee\n\n> Cash in too? 💵\nyes in some countries: Solflare > Deposit > MoneyGram > pick a location > pay cash > USDC lands in your wallet\n\n> Is it safe? 🔒 \nyour USDC stays in your own wallet until you sign. MoneyGram is a licensed money transfer company with 480k+ locations.\n\n> Any other question? 🙋‍♂\nask in the replies below and i'll answer",
-          "createdAt": "2026-12-09T19:07:27.000Z",
-          "likeCount": 71,
-          "viewCount": 3839,
-          "url": "https://x.com/inno_sol/status/2130741132065984747"
         }
       ],
       "mentions24h": null,
@@ -64,53 +64,53 @@
       "name": "toly 🇺🇸",
       "description": "Co-Founder of Solana Labs. Award winning phone creator. NFA, don’t trust me, mostly technical gibberish.",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2120273337930915840/Vew9h7W3_normal.jpg",
-      "followers": 2669913,
+      "followers": 2669759,
       "following": 7470,
-      "tweetCount": 120708,
+      "tweetCount": 120710,
       "posts": [
+        {
+          "id": "2131257581847155183",
+          "text": "It’s pretty lame to exclude congress or the government from a large part of the economy that people normally participate in and that the government is supposed to understand. \n\nLet them trade.  If the fear is insider information, make them post their trades a week before it executes.",
+          "createdAt": "2026-12-11T05:19:39.000Z",
+          "likeCount": 55,
+          "viewCount": 20988,
+          "url": "https://x.com/toly/status/2131257581847155183"
+        },
         {
           "id": "2131241110450364641",
           "text": "🇺🇸🇺🇸🇺🇸 https://t.co/nsUTvn2Vd9",
           "createdAt": "2026-12-11T04:14:11.000Z",
-          "likeCount": 16,
-          "viewCount": 8767,
+          "likeCount": 39,
+          "viewCount": 21785,
           "url": "https://x.com/toly/status/2131241110450364641"
         },
         {
           "id": "2131212797031903657",
           "text": "There is a theory that up until 1000 bc people didn’t have a consciousness and they literally heard or imagined voices that told them what to do. https://t.co/wdPuBLOJPB",
           "createdAt": "2026-12-11T02:21:41.000Z",
-          "likeCount": 54,
-          "viewCount": 16826,
+          "likeCount": 114,
+          "viewCount": 29749,
           "url": "https://x.com/toly/status/2131212797031903657"
         },
         {
           "id": "2131210991639937444",
           "text": "👑👑👑 https://t.co/64S2UGnFVD",
           "createdAt": "2026-12-11T02:14:31.000Z",
-          "likeCount": 38,
-          "viewCount": 13068,
+          "likeCount": 64,
+          "viewCount": 19738,
           "url": "https://x.com/toly/status/2131210991639937444"
         },
         {
           "id": "2131202280347378079",
           "text": "Shrincs is great! https://t.co/SrcFzELDsP",
           "createdAt": "2026-12-11T01:39:54.000Z",
-          "likeCount": 50,
-          "viewCount": 14179,
+          "likeCount": 74,
+          "viewCount": 24043,
           "url": "https://x.com/toly/status/2131202280347378079"
-        },
-        {
-          "id": "2131191773427077390",
-          "text": "Omg. https://t.co/bMJP0WQvOf https://t.co/kX9XrCQbDa",
-          "createdAt": "2026-12-11T00:58:09.000Z",
-          "likeCount": 29,
-          "viewCount": 12707,
-          "url": "https://x.com/toly/status/2131191773427077390"
         }
       ],
       "mentions24h": null,
-      "followerChange": -3324
+      "followerChange": -3478
     },
     {
       "handle": "rajgokal",
@@ -119,7 +119,7 @@
       "name": "raj 🖤",
       "description": "@solana accelerationist. giga-techno-optimist. bad jokes are my own. rt's and likes are not endorsements. do your own research.",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1984256809427955712/H9T9bSeV_normal.jpg",
-      "followers": 2309318,
+      "followers": 2309157,
       "following": 2658,
       "tweetCount": 11088,
       "posts": [
@@ -127,16 +127,16 @@
           "id": "2130487239029506371",
           "text": "they should just shorten their catch phrase to “destroy wealth!” https://t.co/awPffTRn5O",
           "createdAt": "2026-12-09T02:18:34.000Z",
-          "likeCount": 112,
-          "viewCount": 21466,
+          "likeCount": 113,
+          "viewCount": 21547,
           "url": "https://x.com/rajgokal/status/2130487239029506371"
         },
         {
           "id": "2130163518494401018",
           "text": "sad but inevitable https://t.co/NHI6eC2s2O",
           "createdAt": "2026-12-08T04:52:13.000Z",
-          "likeCount": 142,
-          "viewCount": 40030,
+          "likeCount": 143,
+          "viewCount": 40075,
           "url": "https://x.com/rajgokal/status/2130163518494401018"
         },
         {
@@ -144,7 +144,7 @@
           "text": "absolute chads behind grok bot https://t.co/lfP2zGUoIJ",
           "createdAt": "2026-12-04T18:53:46.000Z",
           "likeCount": 130,
-          "viewCount": 30164,
+          "viewCount": 30190,
           "url": "https://x.com/rajgokal/status/2128925747054010599"
         },
         {
@@ -152,7 +152,7 @@
           "text": "be fearful when others are greedy. be greedy when others are fearful.\n\nthe timeline is pure fear!",
           "createdAt": "2026-12-04T18:37:33.000Z",
           "likeCount": 688,
-          "viewCount": 60101,
+          "viewCount": 60127,
           "url": "https://x.com/rajgokal/status/2128921667514818739"
         },
         {
@@ -160,12 +160,12 @@
           "text": "congressional hearings are such a laughable farce. they’ll be looked back on as some kind of court jester antics. the very lowest of human behavior on display.",
           "createdAt": "2026-12-04T01:07:36.000Z",
           "likeCount": 177,
-          "viewCount": 31431,
+          "viewCount": 31441,
           "url": "https://x.com/rajgokal/status/2128657440270934528"
         }
       ],
       "mentions24h": null,
-      "followerChange": -4238
+      "followerChange": -4399
     },
     {
       "handle": "mert",
@@ -174,53 +174,53 @@
       "name": "mert",
       "description": "ceo @helius @heliusprivacy — Solana RPCs & APIs — cyphercapitalist",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1975912876243095552/YlVLO4Oz_normal.jpg",
-      "followers": 2275472,
-      "following": 2537,
-      "tweetCount": 78100,
+      "followers": 2275325,
+      "following": 2538,
+      "tweetCount": 78104,
       "posts": [
+        {
+          "id": "2131313871004541401",
+          "text": "90% of my life now consists of not engaging with the 500 new tokens that tag me every other minute\n\nawesome very fun and normal",
+          "createdAt": "2026-12-11T09:03:19.000Z",
+          "likeCount": 275,
+          "viewCount": 15671,
+          "url": "https://x.com/mert/status/2131313871004541401"
+        },
+        {
+          "id": "2131274223343792594",
+          "text": "zcash transparent becomes fully quantum proof next week\n\nshielded pool will be shortly after that\n\nand then it's back to scaling encrypted money at planetary scale\n\nincredibly talented engineers and incredible pace https://t.co/aDzZFx6xkF",
+          "createdAt": "2026-12-11T06:25:46.000Z",
+          "likeCount": 542,
+          "viewCount": 26928,
+          "url": "https://x.com/mert/status/2131274223343792594"
+        },
         {
           "id": "2131117264627978724",
           "text": "I've just received news from trusted sources that something may happen sooner than most had realized. unfortunately confidential.\n\nof course, it is possible that something also may not happen but I bet that it either does or doesn't\n\n we'll find out (or not) soon (or late).",
           "createdAt": "2026-12-10T20:02:04.000Z",
-          "likeCount": 1160,
-          "viewCount": 76271,
+          "likeCount": 1334,
+          "viewCount": 92516,
           "url": "https://x.com/mert/status/2131117264627978724"
         },
         {
           "id": "2130664314159993144",
           "text": "imagine if CT united like they did against cloudflare ceo but for instead promoting crypto w/o internal petty squabbles",
           "createdAt": "2026-12-09T14:02:12.000Z",
-          "likeCount": 1345,
-          "viewCount": 68839,
+          "likeCount": 1346,
+          "viewCount": 69366,
           "url": "https://x.com/mert/status/2130664314159993144"
         },
         {
           "id": "2130635682356101141",
           "text": "say whatever you want about crypto but you can never claim that it is boring\n\nquantum computers, fundamental cryptography, fast markets, trillions at stake\n\nyou just feel alive here",
           "createdAt": "2026-12-09T12:08:26.000Z",
-          "likeCount": 2283,
-          "viewCount": 73933,
+          "likeCount": 2293,
+          "viewCount": 74614,
           "url": "https://x.com/mert/status/2130635682356101141"
-        },
-        {
-          "id": "2130444973195809242",
-          "text": "if you dont believe me, neon can confirm https://t.co/sC9HciIVGW",
-          "createdAt": "2026-12-08T23:30:38.000Z",
-          "likeCount": 86,
-          "viewCount": 8466,
-          "url": "https://x.com/mert/status/2130444973195809242"
-        },
-        {
-          "id": "2130433664744079575",
-          "text": "most don't know this \n\nbut cloudflare terminates thousands of short lived workers per year\n\nhow are human rights organizations sleeping on this?",
-          "createdAt": "2026-12-08T22:45:41.000Z",
-          "likeCount": 1710,
-          "viewCount": 70047,
-          "url": "https://x.com/mert/status/2130433664744079575"
         }
       ],
       "mentions24h": null,
-      "followerChange": -1397
+      "followerChange": -1544
     },
     {
       "handle": "blknoiz06",
@@ -229,53 +229,53 @@
       "name": "Ansem 🐂🀄️",
       "description": "coldest nigga breathing",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2120295476029194240/GxsF3s-A_normal.jpg",
-      "followers": 1437433,
+      "followers": 1437361,
       "following": 9477,
-      "tweetCount": 267237,
+      "tweetCount": 267250,
       "posts": [
         {
-          "id": "2131250469729415335",
-          "text": "My current outlook on $BTC \n\nBase case: several months of consolidation btw $38K and $44K, with $40K generally holding\n\n- monthly and weekly structures remain bearish\n- $30K is more likely than $65K\n- $25K–$30K is my worst-case scenario\n- monthly close above $57K–$58K flips me bullish\n- $61.5K–$62K reclaim changes weekly structure\n- maintain a short bias and fade relief rallies",
-          "createdAt": "2026-12-11T04:51:23.000Z",
-          "likeCount": 135,
-          "viewCount": 21969,
-          "url": "https://x.com/blknoiz06/status/2131250469729415335"
+          "id": "2131302699966611753",
+          "text": "what a guy fr",
+          "createdAt": "2026-12-11T08:18:56.000Z",
+          "likeCount": 164,
+          "viewCount": 40454,
+          "url": "https://x.com/blknoiz06/status/2131302699966611753"
         },
         {
-          "id": "2131232539972944235",
-          "text": "?? https://t.co/dhYxzGCp26",
-          "createdAt": "2026-12-11T03:40:08.000Z",
-          "likeCount": 76,
-          "viewCount": 32712,
-          "url": "https://x.com/blknoiz06/status/2131232539972944235"
+          "id": "2131302650209583200",
+          "text": "shoku really gave us 50x leverage on the s and pee five hunnid",
+          "createdAt": "2026-12-11T08:18:44.000Z",
+          "likeCount": 144,
+          "viewCount": 38095,
+          "url": "https://x.com/blknoiz06/status/2131302650209583200"
         },
         {
-          "id": "2131207023089926557",
-          "text": "what's happening with $PFG?",
-          "createdAt": "2026-12-11T01:58:44.000Z",
-          "likeCount": 66,
-          "viewCount": 34795,
-          "url": "https://x.com/blknoiz06/status/2131207023089926557"
+          "id": "2131302165012451735",
+          "text": "slappatop",
+          "createdAt": "2026-12-11T08:16:48.000Z",
+          "likeCount": 117,
+          "viewCount": 36191,
+          "url": "https://x.com/blknoiz06/status/2131302165012451735"
         },
         {
-          "id": "2131204513470242920",
-          "text": "perps are only going to get more popular among retail traders\n\nbeing able to trade crypto, equities and commodities through the same instrument is incredibly compelling\n\ni'm particularly excited about the social trading angle, where credibility is earned through actual trading performance rather than follower count",
-          "createdAt": "2026-12-11T01:48:46.000Z",
-          "likeCount": 125,
-          "viewCount": 32610,
-          "url": "https://x.com/blknoiz06/status/2131204513470242920"
+          "id": "2131295409490563343",
+          "text": "https://t.co/YxgG24CoL3",
+          "createdAt": "2026-12-11T07:49:57.000Z",
+          "likeCount": 328,
+          "viewCount": 46069,
+          "url": "https://x.com/blknoiz06/status/2131295409490563343"
         },
         {
-          "id": "2131194252948549639",
-          "text": "the US cannot afford to lose the AI race to China\n\ni think we'll eventually see aggressive monetary easing or direct government funding to support AI development, which could be a massive tailwind for Bitcoin\n\ni'm bearish on risk assets over the next 3-6 months, but remain very bullish on $BTC long-term",
-          "createdAt": "2026-12-11T01:08:00.000Z",
-          "likeCount": 128,
-          "viewCount": 36924,
-          "url": "https://x.com/blknoiz06/status/2131194252948549639"
+          "id": "2131265169254690959",
+          "text": "p funny when the person of the year is gonna be a machine next year",
+          "createdAt": "2026-12-11T05:49:47.000Z",
+          "likeCount": 210,
+          "viewCount": 45534,
+          "url": "https://x.com/blknoiz06/status/2131265169254690959"
         }
       ],
       "mentions24h": null,
-      "followerChange": -2564
+      "followerChange": -2636
     },
     {
       "handle": "weremeow",
@@ -284,12 +284,12 @@
       "name": "meow",
       "description": "harness the chaos",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1914034055273742336/NvaIDKua_normal.jpg",
-      "followers": 707828,
+      "followers": 707809,
       "following": 1493,
       "tweetCount": 12073,
       "posts": [],
       "mentions24h": null,
-      "followerChange": -462
+      "followerChange": -481
     },
     {
       "handle": "solbigbrain",
@@ -298,7 +298,7 @@
       "name": "S◎L Big Brain",
       "description": "PFP: @SolanaMBS (join @MonkeDAO) Investment: @BigBrainVC  Advisor: @AzraGames",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1873772860566638592/cTfnGR67_normal.jpg",
-      "followers": 307947,
+      "followers": 307946,
       "following": 11107,
       "tweetCount": 10407,
       "posts": [
@@ -306,16 +306,16 @@
           "id": "2129035084573683903",
           "text": "Wen bottom?\n\nDon’t know. Don’t care. Nobody knows. Fear is VERRRY high. Any buys at these levels will look good on any medium to longer time frame IMO. Odds of timing the exact bottom, is slim. Keep it simple.\n\nBuy fear. Sell euphoria. \n\nNot financial advice. Avoid leverage. 🤝",
           "createdAt": "2026-12-05T02:08:14.000Z",
-          "likeCount": 1370,
-          "viewCount": 53590,
+          "likeCount": 1371,
+          "viewCount": 53617,
           "url": "https://x.com/SOLBigBrain/status/2129035084573683903"
         },
         {
           "id": "2129027972539556106",
           "text": "Just survive. It will get better.\n\nThis drawdown has been brutal. I’m feeling the pain. Majority of my wealth is in the markets. Better days ahead. 🙏",
           "createdAt": "2026-12-05T01:39:58.000Z",
-          "likeCount": 1965,
-          "viewCount": 65043,
+          "likeCount": 1966,
+          "viewCount": 65070,
           "url": "https://x.com/SOLBigBrain/status/2129027972539556106"
         },
         {
@@ -323,7 +323,7 @@
           "text": "Grab your ticket now for next year. https://t.co/dTOExxgwDt",
           "createdAt": "2026-11-18T11:48:50.000Z",
           "likeCount": 308,
-          "viewCount": 17182,
+          "viewCount": 17192,
           "url": "https://x.com/SOLBigBrain/status/2123020606103052415"
         },
         {
@@ -331,7 +331,7 @@
           "text": "We ripping packs at Breakpoint. SBB card is in the set. This is gonna be fun! https://t.co/yp2wYDY7ss",
           "createdAt": "2026-11-05T21:08:06.000Z",
           "likeCount": 191,
-          "viewCount": 15934,
+          "viewCount": 15940,
           "url": "https://x.com/SOLBigBrain/status/2118450306262667714"
         },
         {
@@ -339,12 +339,12 @@
           "text": "Even reaching out manually when I can to help the homies. 🤝\n\nWin, and help win\n\nhttps://t.co/6SLhbcso5d https://t.co/MrCaibuLNW",
           "createdAt": "2026-11-05T20:12:27.000Z",
           "likeCount": 435,
-          "viewCount": 30837,
+          "viewCount": 30841,
           "url": "https://x.com/SOLBigBrain/status/2118436300546068499"
         }
       ],
       "mentions24h": null,
-      "followerChange": -82
+      "followerChange": -83
     },
     {
       "handle": "frankdegods",
@@ -353,53 +353,53 @@
       "name": "Frank",
       "description": "skillsmaxxing (dox: @rohunvora)",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2060043584204689410/Sh83nkwV_normal.jpg",
-      "followers": 540465,
+      "followers": 540492,
       "following": 9054,
-      "tweetCount": 54816,
+      "tweetCount": 54818,
       "posts": [
+        {
+          "id": "2131305316138496105",
+          "text": "whats worse for coin prices?",
+          "createdAt": "2026-12-11T08:29:19.000Z",
+          "likeCount": 69,
+          "viewCount": 14014,
+          "url": "https://x.com/frankdegods/status/2131305316138496105"
+        },
+        {
+          "id": "2131304463063269663",
+          "text": "whole lotta red 🔥",
+          "createdAt": "2026-12-11T08:25:56.000Z",
+          "likeCount": 100,
+          "viewCount": 13292,
+          "url": "https://x.com/frankdegods/status/2131304463063269663"
+        },
         {
           "id": "2131245759433728473",
           "text": "also the PTSD from this era taught me i'd much rather buy the breakout than knife catch the bottom. \n\nthat's just me though, everyone has different styles.",
           "createdAt": "2026-12-11T04:32:40.000Z",
-          "likeCount": 11,
-          "viewCount": 1623,
+          "likeCount": 45,
+          "viewCount": 4490,
           "url": "https://x.com/frankdegods/status/2131245759433728473"
         },
         {
           "id": "2131239763319328799",
-          "text": "if you timed the exact bottom last cycle, it took 335 days for the price to comfortably settle back above the price before the biggest leg down (+117%)\n\nmost of that year was a chop range between 20-30k, plenty of time to DCA for the eventual run to 120k\n\nroughly my thought https://t.co/Wj4XbVDtLE",
+          "text": "if you timed the exact bottom last cycle, it took 335 days for the price to comfortably settle back above the price before the biggest leg down (+117%)\n\nmost of that year was a chop range between 20-30k, plenty of time to DCA for the eventual run to 120k\n\nroughly my thought process going into next yr (skip the bottom, dont oversize in any one spot, dca into stuff that i like)",
           "createdAt": "2026-12-11T04:08:50.000Z",
-          "likeCount": 124,
-          "viewCount": 13848,
+          "likeCount": 401,
+          "viewCount": 42003,
           "url": "https://x.com/frankdegods/status/2131239763319328799"
         },
         {
           "id": "2131236109699129353",
           "text": "^1% chance it plays out in this exact order\n\njust thinking out loud on what sequence of events make most sense to me with the info we all have right now\n\nreasoning is mostly coming from tuning into the btc upgrade debates this week, there's clear division in the process",
           "createdAt": "2026-12-11T03:54:19.000Z",
-          "likeCount": 22,
-          "viewCount": 2854,
+          "likeCount": 42,
+          "viewCount": 5249,
           "url": "https://x.com/frankdegods/status/2131236109699129353"
-        },
-        {
-          "id": "2131234390332092684",
-          "text": "&gt;chop until first btc upgrade goes live (won't address satoshi/dormant coins)\n&gt;fake rally into the news\n&gt;nuke again\n&gt;everyone pushes the freeze\n&gt;hard fork debate politics\n&gt;things get weird (maybe 2 chains)\n&gt;bottom\n&gt;rate cuts + halving is now close\n&gt;moon again with new narratives",
-          "createdAt": "2026-12-11T03:47:29.000Z",
-          "likeCount": 290,
-          "viewCount": 22460,
-          "url": "https://x.com/frankdegods/status/2131234390332092684"
-        },
-        {
-          "id": "2131206183545622906",
-          "text": "imagine a world where there's no quantum fud and the federal reserve has the most hawkish FOMC in recent history\n\nmy guess is we'd be at the same prices we're at today",
-          "createdAt": "2026-12-11T01:55:24.000Z",
-          "likeCount": 203,
-          "viewCount": 16329,
-          "url": "https://x.com/frankdegods/status/2131206183545622906"
         }
       ],
       "mentions24h": null,
-      "followerChange": 119
+      "followerChange": 146
     },
     {
       "handle": "jussy_world",
@@ -410,22 +410,38 @@
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2120953481062391808/Y8Z8owgM_normal.jpg",
       "followers": 77535,
       "following": 1824,
-      "tweetCount": 61686,
+      "tweetCount": 61689,
       "posts": [
+        {
+          "id": "2131341506565075442",
+          "text": "@blknoiz06 Clav went on double jaw surgery\n\nAnsem is full short\n\nCrypto is collapsing...",
+          "createdAt": "2026-12-11T10:53:08.000Z",
+          "likeCount": 1,
+          "viewCount": 164,
+          "url": "https://x.com/jussy_world/status/2131341506565075442"
+        },
+        {
+          "id": "2131338682691174667",
+          "text": ".@blknoiz06 just went full bear on Pumpfun\n\n- Nasdaq: 30x short, $1.25M (“it’s over”)\n- Anthropic: 5x short, $360K\n- $SOL: 12x short, targets $52-55\n\nAnsem is shorting Solana...\n\n$2 trillion wiped out from the US stock market after Fed meeting https://t.co/dpfLvkiWIM",
+          "createdAt": "2026-12-11T10:41:54.000Z",
+          "likeCount": 16,
+          "viewCount": 2440,
+          "url": "https://x.com/jussy_world/status/2131338682691174667"
+        },
         {
           "id": "2131084232529420667",
           "text": "This is a very big warning for crypto....\n\n@clavicular just announced he's flying to Oklahoma right now for double jaw surgery\n\nThe healing would take a whole 9 months\n\nAt this point, is there any hope for Bitcoin to recover?\n\nWho's leading crypto while he heals? https://t.co/b0rdrXkhDJ https://t.co/cryoKxNYXQ",
           "createdAt": "2026-12-10T17:50:49.000Z",
-          "likeCount": 34,
-          "viewCount": 9946,
+          "likeCount": 37,
+          "viewCount": 10813,
           "url": "https://x.com/jussy_world/status/2131084232529420667"
         },
         {
           "id": "2131078121604698399",
           "text": "A whole blockchain just deleted itself to move to Solana...\n\nZetaChain stopped making blocks forever on Dec 9\n\n- 99.4% voted yes\n- Every $ZETA moved 1:1 to Solana, zero new tokens\n- 0% inflation now, and 55M ZETA gets burned in 2027\n- They launched ZetaLabs on Solana: a private https://t.co/6bn3k15L3k https://t.co/Q0R2bLPHxS",
           "createdAt": "2026-12-10T17:26:32.000Z",
-          "likeCount": 58,
-          "viewCount": 5624,
+          "likeCount": 103,
+          "viewCount": 8096,
           "url": "https://x.com/jussy_world/status/2131078121604698399"
         },
         {
@@ -433,24 +449,8 @@
           "text": "Try Moonshots here: https://t.co/HQydGxPNMA",
           "createdAt": "2026-12-10T16:40:28.000Z",
           "likeCount": 2,
-          "viewCount": 221,
+          "viewCount": 253,
           "url": "https://x.com/jussy_world/status/2131066530205237433"
-        },
-        {
-          "id": "2131066256589742229",
-          "text": "I’m fck bad at Trenches…\n\nBUT, here is my latest trades:\n\n- $OPCAT: in at $158K MC, out at $600K (+281%)\n- $BEANCAT: in at $145K, out at $220K (+52%)\n- $UFG: in at $181K, now $324K (+79%), still holding\n\nMoonshots is the reason I keep opening @nansen_ai\n\nIt shows which top https://t.co/IQ9ZTRIG6g https://t.co/kY8a707JJ1",
-          "createdAt": "2026-12-10T16:39:23.000Z",
-          "likeCount": 25,
-          "viewCount": 5034,
-          "url": "https://x.com/jussy_world/status/2131066256589742229"
-        },
-        {
-          "id": "2131047566016156081",
-          "text": "Imagine getting paid $35M for only 11 days of work\n\n- Jensen Huang resigned after the affairs scandal\n\n- CFO Colette Kress stepped in as interim CEO for 11 days\n\n- She got $20.25M for the interim role + $15M retention award\n\n- That’s over $35M total (~$3.2M/day)\n\n- Jensen came https://t.co/EmoRc9DKYc",
-          "createdAt": "2026-12-10T15:25:07.000Z",
-          "likeCount": 27,
-          "viewCount": 4068,
-          "url": "https://x.com/jussy_world/status/2131047566016156081"
         }
       ],
       "mentions24h": null,
@@ -464,15 +464,15 @@
       "description": "defi content | thread writer | using solana",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2090933408822079488/ln03rVKT_normal.jpg",
       "followers": 2279,
-      "following": 1983,
-      "tweetCount": 27610,
+      "following": 1984,
+      "tweetCount": 27616,
       "posts": [
         {
           "id": "2131032549589934221",
           "text": "Free alpha for anyone interested in becoming a Trust Wallet creator\n\nLet me in, @TrustWallet 🙏 https://t.co/PEK310CKAc https://t.co/1shMD5AkSZ",
           "createdAt": "2026-12-10T14:25:27.000Z",
-          "likeCount": 17,
-          "viewCount": 502,
+          "likeCount": 19,
+          "viewCount": 520,
           "url": "https://x.com/timiondegen/status/2131032549589934221"
         },
         {
@@ -480,7 +480,7 @@
           "text": "You can put your stablecoins to work and earn good yield across these protocols on Solana💰 https://t.co/TRzSAVT7Lw",
           "createdAt": "2026-12-10T11:38:18.000Z",
           "likeCount": 16,
-          "viewCount": 313,
+          "viewCount": 322,
           "url": "https://x.com/timiondegen/status/2130990485498122273"
         },
         {
@@ -488,7 +488,7 @@
           "text": "27B transactions on Solana in 2026 🤯 https://t.co/HbcBlKyzva",
           "createdAt": "2026-12-09T11:57:55.000Z",
           "likeCount": 24,
-          "viewCount": 541,
+          "viewCount": 544,
           "url": "https://x.com/timiondegen/status/2130633034240057631"
         },
         {
@@ -504,7 +504,7 @@
           "text": "PayBox never stops shipping \n\nTrading perps with your AI agent just got cooler\n\nPhoenix Trade just went live on PayBox, giving you access to crypto, stocks, ETFs and commodities like oil, silver right from your chat\n\nI also tried it and made my first trade using Claude\n\nOpened a https://t.co/59SvDhidE7",
           "createdAt": "2026-12-07T15:59:33.000Z",
           "likeCount": 26,
-          "viewCount": 702,
+          "viewCount": 703,
           "url": "https://x.com/timiondegen/status/2129969068761387406"
         }
       ],
@@ -518,7 +518,7 @@
       "name": "vibhu",
       "description": "products @ solana foundation",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2061115398854995970/NlohW-pV_normal.jpg",
-      "followers": 69653,
+      "followers": 69652,
       "following": 2666,
       "tweetCount": 44143,
       "posts": [
@@ -527,7 +527,7 @@
           "text": "Update: Now 17% of WSOP Paradise buy-ins https://t.co/dQ9rZlg1Vt",
           "createdAt": "2026-12-09T17:58:30.000Z",
           "likeCount": 132,
-          "viewCount": 9355,
+          "viewCount": 9439,
           "url": "https://x.com/vibhu/status/2130723777780523370"
         },
         {
@@ -535,7 +535,7 @@
           "text": "The leading perp dex in crypto has flat open interest in the same time period FYI\n\nFeel free to cook me in the replies again for posting a factual chart https://t.co/oo1yM0Rv0P",
           "createdAt": "2026-12-08T18:14:27.000Z",
           "likeCount": 8,
-          "viewCount": 800,
+          "viewCount": 814,
           "url": "https://x.com/vibhu/status/2130365405046992999"
         },
         {
@@ -543,7 +543,7 @@
           "text": "Fully onchain perps DEX @PhoenixTrade crossed $100m in open interest this month, up 10x in the last 6 months, with volume &gt; $1.5b run rate per month (up 15x)\n\nNever kys https://t.co/V8NeDBTRn3",
           "createdAt": "2026-12-08T18:14:26.000Z",
           "likeCount": 181,
-          "viewCount": 18673,
+          "viewCount": 18717,
           "url": "https://x.com/vibhu/status/2130365402450452495"
         },
         {
@@ -551,12 +551,12 @@
           "text": "WSOP Vegas: Solana was 5.3% of total buy-ins\nWSOP Bahamas: Solana is 11% of total buy-ins (so far) https://t.co/iMTTtyTwN9",
           "createdAt": "2026-12-07T17:22:11.000Z",
           "likeCount": 225,
-          "viewCount": 29507,
+          "viewCount": 29586,
           "url": "https://x.com/vibhu/status/2129989865312018713"
         }
       ],
       "mentions24h": null,
-      "followerChange": 103
+      "followerChange": 102
     },
     {
       "handle": "armaniferrante",
@@ -565,7 +565,7 @@
       "name": "Armani Ferrante",
       "description": "Founder, CEO @Backpack @MadLads @anchorlang. \n\nJobs: https://t.co/D6Fs0yprr1\nExchange: https://t.co/GdGbaa0D2n\nApp: https://t.co/UR4AAqAO25",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2063909240755159040/tDvFMTN-_normal.jpg",
-      "followers": 171636,
+      "followers": 171633,
       "following": 4535,
       "tweetCount": 42254,
       "posts": [
@@ -574,7 +574,7 @@
           "text": "Let's keep it going. https://t.co/9qVdQMwv0O",
           "createdAt": "2026-12-08T18:55:31.000Z",
           "likeCount": 124,
-          "viewCount": 5403,
+          "viewCount": 5429,
           "url": "https://x.com/armaniferrante/status/2130375741783380428"
         },
         {
@@ -582,7 +582,7 @@
           "text": "A million bricks to build a home 🧱 https://t.co/QP9PMYtwPd",
           "createdAt": "2026-12-08T17:59:45.000Z",
           "likeCount": 202,
-          "viewCount": 5487,
+          "viewCount": 5506,
           "url": "https://x.com/armaniferrante/status/2130361704303489422"
         },
         {
@@ -590,7 +590,7 @@
           "text": "🎯 https://t.co/gV1hhNIfNg",
           "createdAt": "2026-12-08T01:00:59.000Z",
           "likeCount": 107,
-          "viewCount": 5386,
+          "viewCount": 5395,
           "url": "https://x.com/armaniferrante/status/2130105323386232924"
         },
         {
@@ -598,7 +598,7 @@
           "text": "🤯 https://t.co/dqsjt4fxit",
           "createdAt": "2026-12-07T22:02:36.000Z",
           "likeCount": 91,
-          "viewCount": 5333,
+          "viewCount": 5341,
           "url": "https://x.com/armaniferrante/status/2130060432672972901"
         },
         {
@@ -611,7 +611,7 @@
         }
       ],
       "mentions24h": null,
-      "followerChange": 211
+      "followerChange": 208
     },
     {
       "handle": "calilyliu",
@@ -620,24 +620,32 @@
       "name": "Lily Liu",
       "description": "partner success manager & president @solanafndn | board @anagramxyz @ledger @inside_r3",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2048092601803497472/EzkXmSlu_normal.jpg",
-      "followers": 60899,
+      "followers": 60897,
       "following": 2834,
-      "tweetCount": 3954,
+      "tweetCount": 3959,
       "posts": [
+        {
+          "id": "2131340402745917646",
+          "text": "Yes there’s a lot going on https://t.co/vYix8TRuP1",
+          "createdAt": "2026-12-11T10:48:45.000Z",
+          "likeCount": 15,
+          "viewCount": 962,
+          "url": "https://x.com/calilyliu/status/2131340402745917646"
+        },
         {
           "id": "2131002124268196107",
           "text": "Zeta migrates to Solana! https://t.co/rscc07BrJO",
           "createdAt": "2026-12-10T12:24:33.000Z",
-          "likeCount": 158,
-          "viewCount": 6892,
+          "likeCount": 166,
+          "viewCount": 7368,
           "url": "https://x.com/calilyliu/status/2131002124268196107"
         },
         {
           "id": "2130694120452812940",
           "text": "😅 it’s true https://t.co/C5UdTdnpY3",
           "createdAt": "2026-12-09T16:00:39.000Z",
-          "likeCount": 84,
-          "viewCount": 6124,
+          "likeCount": 85,
+          "viewCount": 6164,
           "url": "https://x.com/calilyliu/status/2130694120452812940"
         },
         {
@@ -645,7 +653,7 @@
           "text": "Lucy, Lily\nTomato, Tomatoe https://t.co/w5cYfAr9vm",
           "createdAt": "2026-12-09T08:48:51.000Z",
           "likeCount": 169,
-          "viewCount": 17419,
+          "viewCount": 17462,
           "url": "https://x.com/calilyliu/status/2130585455599243364"
         },
         {
@@ -653,20 +661,12 @@
           "text": "“On prem” https://t.co/OGuLDHAhPN",
           "createdAt": "2026-12-09T08:09:23.000Z",
           "likeCount": 32,
-          "viewCount": 6017,
+          "viewCount": 6049,
           "url": "https://x.com/calilyliu/status/2130575522057085067"
-        },
-        {
-          "id": "2130572666570784949",
-          "text": "It was quite a show https://t.co/y5PJV6b5iF",
-          "createdAt": "2026-12-09T07:58:02.000Z",
-          "likeCount": 60,
-          "viewCount": 5484,
-          "url": "https://x.com/calilyliu/status/2130572666570784949"
         }
       ],
       "mentions24h": null,
-      "followerChange": 16
+      "followerChange": 14
     },
     {
       "handle": "austin_federa",
@@ -675,7 +675,7 @@
       "name": "Austin Federa | 🇺🇸",
       "description": "cofounder of @doublezero | increase bandwidth reduce latency | be kind | fmr strategy @solana | Everything's Computer",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2118520495238725632/YYxHHhJb_normal.jpg",
-      "followers": 188074,
+      "followers": 188068,
       "following": 2557,
       "tweetCount": 43812,
       "posts": [
@@ -683,8 +683,8 @@
           "id": "2131137354890895682",
           "text": "Hate to do this on Twitter but does anyone have a contact at Apple on the developer side? We’ve been waiting for 3 weeks for them to approve our developer account which is needed to sign applications for Mac",
           "createdAt": "2026-12-10T21:21:54.000Z",
-          "likeCount": 29,
-          "viewCount": 4240,
+          "likeCount": 35,
+          "viewCount": 5219,
           "url": "https://x.com/Austin_Federa/status/2131137354890895682"
         },
         {
@@ -692,7 +692,7 @@
           "text": "real life footage of my agent team reviewing something over a period of time https://t.co/TDu6YfaNME",
           "createdAt": "2026-12-09T22:22:56.000Z",
           "likeCount": 13,
-          "viewCount": 2039,
+          "viewCount": 2064,
           "url": "https://x.com/Austin_Federa/status/2130790326990143932"
         },
         {
@@ -700,7 +700,7 @@
           "text": "I am thrilled to announce my wife's dog is PQAI compliant, having received certification from Certik https://t.co/k6XgjGX6oR",
           "createdAt": "2026-12-09T21:29:35.000Z",
           "likeCount": 60,
-          "viewCount": 4955,
+          "viewCount": 4987,
           "url": "https://x.com/Austin_Federa/status/2130776899328872930"
         },
         {
@@ -708,7 +708,7 @@
           "text": "this looks pretty good https://t.co/a1nPkDqxQq",
           "createdAt": "2026-12-09T02:59:55.000Z",
           "likeCount": 23,
-          "viewCount": 5699,
+          "viewCount": 5707,
           "url": "https://x.com/Austin_Federa/status/2130497643746828797"
         },
         {
@@ -716,12 +716,12 @@
           "text": "nyc is having its Rooftop Koreans moment",
           "createdAt": "2026-12-08T01:17:37.000Z",
           "likeCount": 149,
-          "viewCount": 11553,
+          "viewCount": 11561,
           "url": "https://x.com/Austin_Federa/status/2130109508529561932"
         }
       ],
       "mentions24h": null,
-      "followerChange": 184
+      "followerChange": 178
     },
     {
       "handle": "a1lon9",
@@ -730,7 +730,7 @@
       "name": "alon",
       "description": "co-founder @pumpfun",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1875434258426187776/XUJTdd67_normal.jpg",
-      "followers": 434452,
+      "followers": 434476,
       "following": 4159,
       "tweetCount": 8118,
       "posts": [
@@ -738,32 +738,32 @@
           "id": "2131146902490280300",
           "text": "https://t.co/NFmFcss4ju",
           "createdAt": "2026-12-10T21:59:51.000Z",
-          "likeCount": 704,
-          "viewCount": 116295,
+          "likeCount": 816,
+          "viewCount": 148227,
           "url": "https://x.com/a1lon9/status/2131146902490280300"
         },
         {
           "id": "2131077062320595357",
           "text": "Join the next one, live NOW! https://t.co/wydicdPimb",
           "createdAt": "2026-12-10T17:22:19.000Z",
-          "likeCount": 50,
-          "viewCount": 8739,
+          "likeCount": 51,
+          "viewCount": 9113,
           "url": "https://x.com/a1lon9/status/2131077062320595357"
         },
         {
           "id": "2131077055324487750",
           "text": "literally a once in a lifetime moment during the final minute of the last spot trading competition on Pumpfun\n\nshoutout @tofikyeah &amp; @tarzan for an absolutely incredible battle! \n\nexcited to see some more action in the $1M Christmas Comp (live now!) https://t.co/oEiXa0fqN8",
           "createdAt": "2026-12-10T17:22:18.000Z",
-          "likeCount": 485,
-          "viewCount": 70702,
+          "likeCount": 498,
+          "viewCount": 75278,
           "url": "https://x.com/a1lon9/status/2131077055324487750"
         },
         {
           "id": "2130776497015398789",
-          "text": "The block0 fee has only been live for a few days, and we transparently didn't see any reason for a 1% fee to have an impact on block0 sniping/bundling\n\nSurprisingly, initial results have shown a small but noticeable improvement in the reduction of block0 buys from non-dev wallets. Here are our early findings:\n\n1) Launches with a non-dev buy in block0 dropped from 26.3% to 19.2% (our data is slightly different to Adam’s)\n\n2) Data indicates that many deployers are moving their bundle buys to block 1, which we’re actively analyzing. The addition of a fee on the following blocks is being considered.\n\nGiven the 1% fee was implemented as the lowest value which would show *no* change, it's interesting to see that even with a small fee, behavior does change.\n\nThe plan remains to gradually increase the fee over the coming weeks, and the approach will continue to be data-driven.\n\nThis isn't a victory lap of any kind - we want to provide transparency along the journey of disincentivizing block0 bundling & sniping. \n\nThe ultimate goal is to create a healthier ecosystem environment by reducing non-transparent behavior at launch (such as bundling), thereby giving everyday traders a fairer chance to get involved in a coin’s earliest stages.",
+          "text": "The block0 fee has only been live for a few days, and we transparently didn't see any reason for a 1% fee to have an impact on block0 sniping/bundling\n\nSurprisingly, initial results have shown a small but noticeable improvement in the reduction of block0 buys from non-dev https://t.co/MxVYeCCLdR",
           "createdAt": "2026-12-09T21:27:59.000Z",
-          "likeCount": 366,
-          "viewCount": 75690,
+          "likeCount": 369,
+          "viewCount": 76771,
           "url": "https://x.com/a1lon9/status/2130776497015398789"
         },
         {
@@ -771,12 +771,12 @@
           "text": "definition of making a name for yourself on the Pumpfun app\n\nhttps://t.co/A8yY5LYpFQ",
           "createdAt": "2026-12-08T20:33:50.000Z",
           "likeCount": 32,
-          "viewCount": 6111,
+          "viewCount": 6130,
           "url": "https://x.com/a1lon9/status/2130400483151933556"
         }
       ],
       "mentions24h": null,
-      "followerChange": -18
+      "followerChange": 6
     },
     {
       "handle": "soljakey",
@@ -785,7 +785,7 @@
       "name": "Jakey",
       "description": "Inquiries: @stephenjohnii\n\nhttps://t.co/2F9nMt2PIx",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2129457805673603072/VQe_qr3H_normal.jpg",
-      "followers": 215863,
+      "followers": 215846,
       "following": 6880,
       "tweetCount": 66848,
       "posts": [
@@ -793,45 +793,45 @@
           "id": "2131217746654581037",
           "text": "I need your help.\n\nPlease like or share this tweet if you think I should be released. \n\nI am not a killer. \n\nI did not hurt anyone.\n\nBut I am caged and treated like one \n\nThis makes no sense.",
           "createdAt": "2026-12-11T02:41:21.000Z",
-          "likeCount": 241,
-          "viewCount": 16615,
+          "likeCount": 356,
+          "viewCount": 31158,
           "url": "https://x.com/SolJakey/status/2131217746654581037"
         },
         {
           "id": "2131162228984561780",
           "text": "God Bless America 🇺🇸",
           "createdAt": "2026-12-10T23:00:45.000Z",
-          "likeCount": 72,
-          "viewCount": 5544,
+          "likeCount": 78,
+          "viewCount": 6596,
           "url": "https://x.com/SolJakey/status/2131162228984561780"
         },
         {
           "id": "2131116294602891530",
           "text": "I've been in ICE custody for over a week now.\n\nAnother update: \n\nthe mattress on my bed is basically a yoga mat \n\nno deodorant for the last week, i smell like shit\n\nI dont go outside because its too cold so i haven’t seen the sun in basically a week.\n\nI dont have a sweater. I",
           "createdAt": "2026-12-10T19:58:13.000Z",
-          "likeCount": 234,
-          "viewCount": 37747,
+          "likeCount": 259,
+          "viewCount": 44127,
           "url": "https://x.com/SolJakey/status/2131116294602891530"
         },
         {
           "id": "2130783194966585390",
           "text": "To be clear:\n\nJake did not vote in the 2024 United States presidential election.\n\nThe social media post circulating below was parody, created in response to the viral conversation surrounding California's voter ID requirements at the time.\n\nIt was fictional content intended for https://t.co/1tDeZkqPx5",
           "createdAt": "2026-12-09T21:54:36.000Z",
-          "likeCount": 91,
-          "viewCount": 27310,
+          "likeCount": 92,
+          "viewCount": 27963,
           "url": "https://x.com/SolJakey/status/2130783194966585390"
         },
         {
           "id": "2130710145282015618",
           "text": "I've been in ICE custody for almost a week now.\n\nAnother update: \n\nNo zyns is brutal so ive been chewing on #2 pencils \n\niHeartRadio is basically spotify for prison \n\nA small jar of peanut butter is $9 here btw\n\nI missed my 4:30am beans breakfast so it looks like i’m fasting",
           "createdAt": "2026-12-09T17:04:19.000Z",
-          "likeCount": 277,
-          "viewCount": 40384,
+          "likeCount": 281,
+          "viewCount": 40966,
           "url": "https://x.com/SolJakey/status/2130710145282015618"
         }
       ],
       "mentions24h": null,
-      "followerChange": 383
+      "followerChange": 366
     },
     {
       "handle": "hsakatrades",
@@ -840,7 +840,7 @@
       "name": "Hsaka",
       "description": "• I trade, I drink your milkshake •",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1690929913270792192/6n-PzBnB_normal.jpg",
-      "followers": 598455,
+      "followers": 598452,
       "following": 3235,
       "tweetCount": 23002,
       "posts": [
@@ -849,7 +849,7 @@
           "text": "Merry Christmas ya filthy animals. https://t.co/7wRQ17xCcC",
           "createdAt": "2025-12-25T18:05:40.000Z",
           "likeCount": 2250,
-          "viewCount": 197788,
+          "viewCount": 197831,
           "url": "https://x.com/HsakaTrades/status/2004252217667395741"
         },
         {
@@ -857,7 +857,7 @@
           "text": "which sophisticated market participant woke up and decided to speedrun weeks worth of rotations within a few hrs https://t.co/x67NQt1ooS",
           "createdAt": "2025-11-08T01:12:53.000Z",
           "likeCount": 1687,
-          "viewCount": 325593,
+          "viewCount": 325609,
           "url": "https://x.com/HsakaTrades/status/1986965111333134411"
         },
         {
@@ -865,7 +865,7 @@
           "text": "nance on track to list more perps this year than the past 3 years combined.\n\nfix this, for the sake of the industry (and your business) https://t.co/tzbCM2RdWR",
           "createdAt": "2025-11-03T12:41:18.000Z",
           "likeCount": 1576,
-          "viewCount": 230440,
+          "viewCount": 230476,
           "url": "https://x.com/HsakaTrades/status/1985326419107328265"
         },
         {
@@ -873,7 +873,7 @@
           "text": "to the 3000 perp dexs in the works, there's no need  to reinvent the wheel when it comes to the UI. we solved the UI years ago.\n\njust ape the core binance/hl UI, add your own flavour where applicable.\n\nthe click trader hates having to retrain its muscle memory every month. https://t.co/i4aj6Gs9e5",
           "createdAt": "2025-10-31T16:38:40.000Z",
           "likeCount": 1261,
-          "viewCount": 145285,
+          "viewCount": 145316,
           "url": "https://x.com/HsakaTrades/status/1984298990783873182"
         },
         {
@@ -881,12 +881,12 @@
           "text": "closed everything at breakeven yesterday btw https://t.co/RF7MIWZXQj",
           "createdAt": "2025-10-30T17:22:01.000Z",
           "likeCount": 2584,
-          "viewCount": 436742,
+          "viewCount": 436771,
           "url": "https://x.com/HsakaTrades/status/1983947510088438022"
         }
       ],
       "mentions24h": null,
-      "followerChange": 201
+      "followerChange": 198
     },
     {
       "handle": "muststopmurad",
@@ -895,53 +895,53 @@
       "name": "Murad 💹🧲",
       "description": "Crypto Investor since 2013.\nSPX6900 = biggest Crypto Movement of all time.\nPast @Princeton",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2084373240508510208/BCXFWGNA_normal.jpg",
-      "followers": 722130,
+      "followers": 722136,
       "following": 8366,
-      "tweetCount": 19787,
+      "tweetCount": 19790,
       "posts": [
+        {
+          "id": "2131343705592545568",
+          "text": "Cult Memecoins are the most post-AGI ready assets in the entire Crypto Space.",
+          "createdAt": "2026-12-11T11:01:52.000Z",
+          "likeCount": 86,
+          "viewCount": 12107,
+          "url": "https://x.com/MustStopMurad/status/2131343705592545568"
+        },
         {
           "id": "2131123954639376464",
           "text": "The single biggest opportunity in the history of Crypto is hiding in plain sight.\n\nWill you capture it, or let it slip?\n\ncredit: @STPC_Pro https://t.co/N7kMDLvwMK",
           "createdAt": "2026-12-10T20:28:39.000Z",
-          "likeCount": 588,
-          "viewCount": 32709,
+          "likeCount": 703,
+          "viewCount": 37846,
           "url": "https://x.com/MustStopMurad/status/2131123954639376464"
         },
         {
           "id": "2131081981287121114",
           "text": "The bear market is coming to an end.",
           "createdAt": "2026-12-10T17:41:52.000Z",
-          "likeCount": 1805,
-          "viewCount": 81001,
+          "likeCount": 2028,
+          "viewCount": 96372,
           "url": "https://x.com/MustStopMurad/status/2131081981287121114"
         },
         {
           "id": "2131050587810672767",
           "text": "You have to HODL to Win.\n\nBut that’s not enough.\n\nYou also have to HODL *the right thing*\n\nSo what SHOULD YOU HOLD?\n\nThere are different kinds of coins.\n\nCategory 1 - These are “Revenue coins” - Quasi stocks, equity onchain  Their proponents argue - “Guys, buy my coin because it makes a certain amount of revenue etc.)”\n\nCategory 2 - Then there are coins like Ethereum, Bitcoin, Zcash - Their proponents say things like: “There are certain properties (scarcity, programmability, privacy), because of certain network properties you should buy my coin because it’s better than others at a certain function”\n\nCategory 3 - These are the Top Tier “Memecoins” that have persisted for years and continue to grow (mentioned earlier). They start to resemble Movements more than just memecoins. Once again, I’m *NOT* talking about the the flavor of the day gambling memecoins, I don’t even consider them. I am talking about Blue chip memecoins with giant communities and years of history (e.g. DOGE, SPX6900). 99% of their value comes entirely from the community, the goal, the symbolism, the mission. I am a believer in this Category (Category 3)\n\nI believe that AI, whether it is AI of megacorps, or self-sovereign AI, will disrupt the first two categories.\n\nI am skeptical that the way these systems are currently built is “the last word”. This isn’t even about security and cryptography, but their entire top-to-bottom design. It is likely that it is still very far from optimal.\n\nThere is a high risk that over the next 10 years, a lot of crypto category leaders when it comes to Utility or Revenue, will be disrupted by something that will be 5-10x+ better.\n\nAs a human being, a human engineer, you won’t be able to compete with machines when it comes to making something faster, more private, more verifiable, higher throughput etc.\n\nThis goes against what everyone (VC, bloggers) are saying.\n\nI strongly believe that this is totally paradoxical but think of it this way:\n\nIf you knew that ASI or AGI is coming next week would you rather buy the Mona Lisa or an Accounting SaaS company?\n\nMona Lisa doesn’t derive its value from optimizing stuff or making things more efficient.\n\nIt derives its value from Provenance, Culture, Symbolism. \n\nIt's a Sociocultural Schelling Point rather than a Technological one.\n\nYou will see a similar dynamic in Crypto.\n\nThings that rely on Utility or Revenue - these things will be disrupted 10 more times over the coming decade.\n\nIt may sound crazy but I think that the strongest “memecoins” that are truly cult like (aka movement coins) are more likely to survive and thrive through the AGI transition.\n\nTheir value doesn’t come from Software, Utility or Revenue.\n\nTheir value comes from people who Evangelize the coin’s mission, hence they are infinitely more undisruptable. \n\nOver the next 3-4 years, Top Tier memecoins will outperform all utility coins and revenue coins.",
           "createdAt": "2026-12-10T15:37:07.000Z",
-          "likeCount": 773,
-          "viewCount": 48028,
+          "likeCount": 838,
+          "viewCount": 54002,
           "url": "https://x.com/MustStopMurad/status/2131050587810672767"
         },
         {
           "id": "2131014595565305911",
           "text": "The people who do best during the bull market are the ones who are buying during the bear market.\n\nIt's simple as that.",
           "createdAt": "2026-12-10T13:14:06.000Z",
-          "likeCount": 1009,
-          "viewCount": 44001,
+          "likeCount": 1084,
+          "viewCount": 46231,
           "url": "https://x.com/MustStopMurad/status/2131014595565305911"
-        },
-        {
-          "id": "2130981975980904876",
-          "text": "The best investments of the future will look like noticing an emerging new religion before its popularity 1000x’s.",
-          "createdAt": "2026-12-10T11:04:29.000Z",
-          "likeCount": 668,
-          "viewCount": 38936,
-          "url": "https://x.com/MustStopMurad/status/2130981975980904876"
         }
       ],
       "mentions24h": null,
-      "followerChange": -526
+      "followerChange": -520
     },
     {
       "handle": "cobie",
@@ -950,7 +950,7 @@
       "name": "Cobie",
       "description": "@echodotxyz @coinbase @uponlytv",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1955773696565719040/zVpm_8at_normal.jpg",
-      "followers": 1244828,
+      "followers": 1244798,
       "following": 1289,
       "tweetCount": 72956,
       "posts": [
@@ -958,8 +958,8 @@
           "id": "2129105004879568918",
           "text": "https://t.co/BSW5hKtbBc",
           "createdAt": "2026-12-05T06:46:04.000Z",
-          "likeCount": 10870,
-          "viewCount": 394470,
+          "likeCount": 10873,
+          "viewCount": 394931,
           "url": "https://x.com/cobie/status/2129105004879568918"
         },
         {
@@ -967,7 +967,7 @@
           "text": "Anyone on euw?",
           "createdAt": "2026-11-13T04:02:26.000Z",
           "likeCount": 313,
-          "viewCount": 25528,
+          "viewCount": 25568,
           "url": "https://x.com/cobie/status/2121091290725298516"
         },
         {
@@ -983,7 +983,7 @@
           "text": "Nobody move",
           "createdAt": "2026-08-21T09:01:20.000Z",
           "likeCount": 9377,
-          "viewCount": 848405,
+          "viewCount": 848669,
           "url": "https://x.com/cobie/status/2090725931853758650"
         },
         {
@@ -991,12 +991,12 @@
           "text": "https://t.co/jxf39LDTud",
           "createdAt": "2026-08-12T00:43:57.000Z",
           "likeCount": 6499,
-          "viewCount": 818187,
+          "viewCount": 818382,
           "url": "https://x.com/cobie/status/2087339271401148835"
         }
       ],
       "mentions24h": null,
-      "followerChange": 165
+      "followerChange": 135
     },
     {
       "handle": "0xsoju",
@@ -1005,24 +1005,24 @@
       "name": "Soju 燒酒 | funemployed",
       "description": "Prev @MeteoraAG / @BedrockFndn / @JupiterExchange",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1994948400140173312/T_1Y1y7S_normal.jpg",
-      "followers": 39889,
-      "following": 2093,
-      "tweetCount": 16266,
+      "followers": 39888,
+      "following": 2092,
+      "tweetCount": 16267,
       "posts": [
         {
           "id": "2131245795290820846",
           "text": "&gt; Claude duet is live \n&gt; your Anthropic plan has renewed",
           "createdAt": "2026-12-11T04:32:48.000Z",
-          "likeCount": 4,
-          "viewCount": 679,
+          "likeCount": 15,
+          "viewCount": 2138,
           "url": "https://x.com/0xSoju/status/2131245795290820846"
         },
         {
           "id": "2130534998784758228",
           "text": "extremely interesting to watch the $TSLA and $SPCX drama and see the parallels with the crypto world.\n\n$TSLA is literally a community-takeover by a dev (Elon Musk) who then built his own company ($SPCX), around the same time.",
           "createdAt": "2026-12-09T05:28:21.000Z",
-          "likeCount": 17,
-          "viewCount": 2929,
+          "likeCount": 18,
+          "viewCount": 2962,
           "url": "https://x.com/0xSoju/status/2130534998784758228"
         },
         {
@@ -1030,7 +1030,7 @@
           "text": "Fudding to buy lower, Elon Musk edition https://t.co/wTrtR9UxZL",
           "createdAt": "2026-12-08T04:13:21.000Z",
           "likeCount": 9,
-          "viewCount": 2423,
+          "viewCount": 2430,
           "url": "https://x.com/0xSoju/status/2130153736555368477"
         },
         {
@@ -1038,7 +1038,7 @@
           "text": "fudding to buy lower , US government edition https://t.co/YauwczaGD5",
           "createdAt": "2026-12-07T02:03:24.000Z",
           "likeCount": 10,
-          "viewCount": 1673,
+          "viewCount": 1679,
           "url": "https://x.com/0xSoju/status/2129758645114245398"
         },
         {
@@ -1046,12 +1046,12 @@
           "text": "the entire crypto industry &amp; holder base https://t.co/6XtlijTLD5",
           "createdAt": "2026-12-05T13:31:50.000Z",
           "likeCount": 57,
-          "viewCount": 2278,
+          "viewCount": 2281,
           "url": "https://x.com/0xSoju/status/2129207119912313098"
         }
       ],
       "mentions24h": null,
-      "followerChange": -46
+      "followerChange": -47
     }
   ]
 }
